@@ -177,6 +177,48 @@
       background: var(--accent-green);
       color: #052e16;
     }
+    .ex-pill.mark-maru {
+      border: 1px solid #4ade80;
+      color: #86efac;
+    }
+    .ex-pill.mark-sankaku {
+      border: 1px solid #fbbf24;
+      color: #fde68a;
+    }
+    .ex-pill.active.mark-maru,
+    .ex-pill.active.mark-sankaku {
+      color: #052e16;
+    }
+    .mark-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 4px;
+    }
+    .mark-badge-maru {
+      background: rgba(34, 197, 94, 0.25);
+      color: #4ade80;
+      border: 1px solid #4ade80;
+    }
+    .mark-badge-sankaku {
+      background: rgba(251, 191, 36, 0.22);
+      color: #fbbf24;
+      border: 1px solid #fbbf24;
+    }
+    .example-btn.has-maru {
+      border-color: rgba(74, 222, 128, 0.55);
+    }
+    .example-btn.has-sankaku {
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+    .example-btn.active {
+      border-color: var(--accent-green);
+      background: #132c28;
+    }
 
     /* Main Workspace Grid */
     .layout {
@@ -1052,6 +1094,12 @@
               <button class="btn btn-sm btn-primary" id="btn-test-example">▶ 試し再生</button>
             </h3>
             <div class="nudge-row">
+              <span class="nudge-label">目印</span>
+              <button class="btn btn-sm mark-edit-btn" data-mark="〇">〇 はまった</button>
+              <button class="btn btn-sm mark-edit-btn" data-mark="△">△ 参考</button>
+              <button class="btn btn-sm mark-edit-btn" data-mark="">なし</button>
+            </div>
+            <div class="nudge-row">
               <span class="nudge-label">開始秒</span>
               <button class="btn btn-sm" data-target="example" data-field="start_sec" data-delta="-5">-5秒</button>
               <button class="btn btn-sm" data-target="example" data-field="start_sec" data-delta="-1">-1秒</button>
@@ -1113,7 +1161,7 @@
 
   <!-- Embedded Dataset -->
   <script id="tactics-data" type="application/json">{
-  "generated_at": "2026-12-26 13:58",
+  "generated_at": "2026-12-26 14:24",
   "title": "U-8 サッカー戦術 理論×実例 比較プレイヤー",
   "source_channel": "MAESTRO LESSONS",
   "points": [
@@ -1150,6 +1198,7 @@
         {
           "clip_uid": "T01_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1169,6 +1218,7 @@
         {
           "clip_uid": "T01_ex_2",
           "rank": 2,
+          "coach_mark": "〇",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1189,6 +1239,7 @@
         {
           "clip_uid": "T01_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1208,6 +1259,7 @@
         {
           "clip_uid": "T01_ex_4",
           "rank": 4,
+          "coach_mark": "△",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1252,6 +1304,7 @@
         {
           "clip_uid": "T02_ex_1",
           "rank": 1,
+          "coach_mark": "△",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1272,6 +1325,7 @@
         {
           "clip_uid": "T02_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1291,6 +1345,7 @@
         {
           "clip_uid": "T02_ex_3",
           "rank": 3,
+          "coach_mark": "△",
           "video_id": "9DfVVZ1zNrs",
           "match_name": "第48回 決勝（ハイライト）バディーSC vs 東京ヴェルディジュニア",
           "tournament": "第48回全日本U-12",
@@ -1309,6 +1364,7 @@
         {
           "clip_uid": "T02_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1351,6 +1407,7 @@
         {
           "clip_uid": "T03_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1371,6 +1428,7 @@
         {
           "clip_uid": "T03_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1390,6 +1448,7 @@
         {
           "clip_uid": "T03_ex_3",
           "rank": 3,
+          "coach_mark": "△",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1409,6 +1468,7 @@
         {
           "clip_uid": "T03_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1459,6 +1519,7 @@
         {
           "clip_uid": "T04_ex_1",
           "rank": 1,
+          "coach_mark": "〇",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1478,6 +1539,7 @@
         {
           "clip_uid": "T04_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1497,6 +1559,7 @@
         {
           "clip_uid": "T04_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "uclej78Doos",
           "match_name": "第49回 準決勝（ハイライト）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1516,6 +1579,7 @@
         {
           "clip_uid": "T04_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1558,6 +1622,7 @@
         {
           "clip_uid": "T05_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1579,6 +1644,7 @@
         {
           "clip_uid": "T05_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1598,6 +1664,7 @@
         {
           "clip_uid": "T05_ex_3",
           "rank": 3,
+          "coach_mark": "△",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1617,6 +1684,7 @@
         {
           "clip_uid": "T05_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1659,6 +1727,7 @@
         {
           "clip_uid": "T06_ex_1",
           "rank": 1,
+          "coach_mark": "△",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1678,6 +1747,7 @@
         {
           "clip_uid": "T06_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1697,6 +1767,7 @@
         {
           "clip_uid": "T06_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1716,6 +1787,7 @@
         {
           "clip_uid": "T06_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1766,6 +1838,7 @@
         {
           "clip_uid": "T07_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1785,6 +1858,7 @@
         {
           "clip_uid": "T07_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1803,6 +1877,7 @@
         {
           "clip_uid": "T07_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1821,6 +1896,7 @@
         {
           "clip_uid": "T07_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -1871,6 +1947,7 @@
         {
           "clip_uid": "T08_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1889,6 +1966,7 @@
         {
           "clip_uid": "T08_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1908,6 +1986,7 @@
         {
           "clip_uid": "T08_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1926,6 +2005,7 @@
         {
           "clip_uid": "T08_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1968,6 +2048,7 @@
         {
           "clip_uid": "T09_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "Dpd0bICWadY",
           "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -1987,6 +2068,7 @@
         {
           "clip_uid": "T09_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "9qT2fFRbp8Y",
           "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
           "tournament": "第45回全日本U-12",
@@ -2006,6 +2088,7 @@
         {
           "clip_uid": "T09_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -2024,6 +2107,7 @@
         {
           "clip_uid": "T09_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -2074,6 +2158,7 @@
         {
           "clip_uid": "T10_ex_1",
           "rank": 1,
+          "coach_mark": "",
           "video_id": "6KClWe3WUQs",
           "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
           "tournament": "第49回全日本U-12（2025年12月）",
@@ -2093,6 +2178,7 @@
         {
           "clip_uid": "T10_ex_2",
           "rank": 2,
+          "coach_mark": "",
           "video_id": "1srti9TNhF4",
           "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
           "tournament": "第46回全日本U-12",
@@ -2112,6 +2198,7 @@
         {
           "clip_uid": "T10_ex_3",
           "rank": 3,
+          "coach_mark": "",
           "video_id": "9qT2fFRbp8Y",
           "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
           "tournament": "第45回全日本U-12",
@@ -2131,6 +2218,7 @@
         {
           "clip_uid": "T10_ex_4",
           "rank": 4,
+          "coach_mark": "",
           "video_id": "9qT2fFRbp8Y",
           "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
           "tournament": "第45回全日本U-12",
@@ -2219,6 +2307,7 @@
               if (Number.isFinite(eov.start_sec)) ex.start_sec = eov.start_sec;
               if (Number.isFinite(eov.end_sec)) ex.end_sec = eov.end_sec;
               if (typeof eov.praise_point === "string") ex.praise_point = eov.praise_point;
+              if (typeof eov.coach_mark === "string") ex.coach_mark = eov.coach_mark;
             });
           }
         });
@@ -2244,6 +2333,7 @@
                 start_sec: ex.start_sec,
                 end_sec: ex.end_sec,
                 praise_point: ex.praise_point,
+                coach_mark: ex.coach_mark || "",
               })),
             })),
           };
@@ -2275,7 +2365,7 @@
 
       // Render Phase Filters
       function renderPhaseFilters() {
-        const phases = ["すべて", "攻撃", "守備", "攻守の切り替え", "個人技術"];
+        const phases = ["すべて", "〇△あり", "攻撃", "守備", "攻守の切り替え", "個人技術"];
         const el = document.getElementById("phase-filters");
         el.innerHTML = "";
         phases.forEach((ph) => {
@@ -2296,14 +2386,23 @@
         const el = document.getElementById("point-list");
         el.innerHTML = "";
         appData.points.forEach((pt, idx) => {
-          if (state.phaseFilter !== "すべて" && pt.phase !== state.phaseFilter) return;
+          const maruCnt = pt.examples.filter((e) => e.coach_mark === "〇").length;
+          const sanCnt = pt.examples.filter((e) => e.coach_mark === "△").length;
+          if (state.phaseFilter === "〇△あり") {
+            if (maruCnt === 0 && sanCnt === 0) return;
+          } else if (state.phaseFilter !== "すべて" && pt.phase !== state.phaseFilter) {
+            return;
+          }
+          const markBadges =
+            (maruCnt ? `<span class="mark-badge mark-badge-maru">〇${maruCnt}</span>` : "") +
+            (sanCnt ? `<span class="mark-badge mark-badge-sankaku">△${sanCnt}</span>` : "");
           const card = document.createElement("button");
           card.className = "point-card" + (idx === state.pointIndex ? " active" : "");
           card.dataset.pointId = pt.id;
           card.innerHTML = `
             <div class="card-head">
               <span class="card-id">${pt.id}</span>
-              <span class="phase-badge phase-${pt.phase}">${pt.phase}</span>
+              <div>${markBadges} <span class="phase-badge phase-${pt.phase}">${pt.phase}</span></div>
             </div>
             <div class="card-title">${pt.name}</div>
             <div class="card-slogan">「${pt.u8_slogan}」</div>
@@ -2360,7 +2459,8 @@
         // TV Caption
         document.getElementById("tv-slogan").textContent = `「${pt.u8_slogan}」`;
         if (ex) {
-          document.getElementById("tv-match-label").textContent = `【実例 ${state.exampleIndex + 1}/${pt.examples.length}】${ex.match_name}（${fmtMMSS(ex.start_sec)}–${fmtMMSS(ex.end_sec)}）`;
+          const markPrefix = ex.coach_mark ? `${ex.coach_mark} ` : "";
+          document.getElementById("tv-match-label").textContent = `【${markPrefix}実例 ${state.exampleIndex + 1}/${pt.examples.length}】${ex.match_name}（${fmtMMSS(ex.start_sec)}–${fmtMMSS(ex.end_sec)}）`;
           document.getElementById("tv-praise-text").textContent = ex.praise_point;
           document.getElementById("tv-excerpt-sub").textContent = `字幕抜粋：「${ex.commentary_excerpt}」`;
         } else {
@@ -2374,9 +2474,10 @@
         pillsEl.innerHTML = "";
         pt.examples.forEach((item, i) => {
           const pbtn = document.createElement("button");
-          pbtn.className = "ex-pill" + (i === state.exampleIndex ? " active" : "");
-          pbtn.textContent = `実例${i + 1}`;
-          pbtn.title = `${item.match_name} (${fmtMMSS(item.start_sec)}–${fmtMMSS(item.end_sec)})`;
+          const markCls = item.coach_mark === "〇" ? " mark-maru" : item.coach_mark === "△" ? " mark-sankaku" : "";
+          pbtn.className = "ex-pill" + markCls + (i === state.exampleIndex ? " active" : "");
+          pbtn.textContent = (item.coach_mark ? `${item.coach_mark} ` : "") + `実例${i + 1}`;
+          pbtn.title = `${item.coach_mark ? "[" + item.coach_mark + "] " : ""}${item.match_name} (${fmtMMSS(item.start_sec)}–${fmtMMSS(item.end_sec)})`;
           pbtn.addEventListener("click", () => {
             state.exampleIndex = i;
             renderStageInfo();
@@ -2402,10 +2503,17 @@
         tabsEl.innerHTML = "";
         pt.examples.forEach((item, i) => {
           const btn = document.createElement("button");
-          btn.className = "example-btn" + (i === state.exampleIndex ? " active" : "");
+          const cardMarkCls = item.coach_mark === "〇" ? " has-maru" : item.coach_mark === "△" ? " has-sankaku" : "";
+          const badgeHtml =
+            item.coach_mark === "〇"
+              ? `<span class="mark-badge mark-badge-maru">〇 おすすめ</span>`
+              : item.coach_mark === "△"
+              ? `<span class="mark-badge mark-badge-sankaku">△ 参考</span>`
+              : "";
+          btn.className = "example-btn" + cardMarkCls + (i === state.exampleIndex ? " active" : "");
           btn.innerHTML = `
             <div class="ex-top">
-              <span>実例 #${i + 1}</span>
+              <span>実例 #${i + 1} ${badgeHtml}</span>
               <span>${item.confidence_label} (${item.confidence_pct}%)</span>
             </div>
             <div class="ex-match">${item.match_name}</div>
@@ -2451,6 +2559,11 @@
           document.getElementById("input-praise").disabled = true;
         }
         document.getElementById("input-slogan").value = pt.u8_slogan;
+        const curMark = ex ? (ex.coach_mark || "") : "";
+        document.querySelectorAll(".mark-edit-btn").forEach((b) => {
+          b.classList.toggle("btn-active", b.dataset.mark === curMark);
+          b.disabled = !ex;
+        });
       }
 
       function updateStageBadges() {
@@ -2985,6 +3098,16 @@
         });
         document.querySelectorAll("[data-setnow]").forEach((btn) => {
           btn.addEventListener("click", () => setFromCurrentPlayerTime(btn.dataset.setnow));
+        });
+        document.querySelectorAll(".mark-edit-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const ex = currentExample();
+            if (!ex) return;
+            ex.coach_mark = btn.dataset.mark;
+            saveOverrides("目印を保存");
+            renderPointList();
+            renderStageInfo();
+          });
         });
 
         document.getElementById("btn-test-theory").addEventListener("click", () => playSingle("theory"));

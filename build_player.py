@@ -106,6 +106,19 @@ CURATED_PRAISE = {
 }
 
 
+# コーチ評価マーク（目印：〇＝ハマっている / △＝部分的に使える）
+COACH_MARKS = {
+    ("T01", 2): "〇",
+    ("T01", 4): "△",
+    ("T02", 1): "△",
+    ("T02", 3): "△",
+    ("T03", 3): "△",
+    ("T04", 1): "〇",
+    ("T05", 3): "△",
+    ("T06", 1): "△",
+}
+
+
 def clean_asr_text(text: str) -> str:
     out = text
     for bad, good in ASR_CLEANUP:
@@ -131,6 +144,7 @@ def build_embedded_data():
             examples.append({
                 "clip_uid": f"{pid}_ex_{idx}",
                 "rank": idx,
+                "coach_mark": COACH_MARKS.get((pid, idx), ""),
                 "video_id": c["video_id"],
                 "match_name": c["match_name"],
                 "tournament": c["tournament"],
@@ -369,6 +383,48 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     .ex-pill.active {
       background: var(--accent-green);
       color: #052e16;
+    }
+    .ex-pill.mark-maru {
+      border: 1px solid #4ade80;
+      color: #86efac;
+    }
+    .ex-pill.mark-sankaku {
+      border: 1px solid #fbbf24;
+      color: #fde68a;
+    }
+    .ex-pill.active.mark-maru,
+    .ex-pill.active.mark-sankaku {
+      color: #052e16;
+    }
+    .mark-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 1px 7px;
+      border-radius: 999px;
+      margin-left: 4px;
+    }
+    .mark-badge-maru {
+      background: rgba(34, 197, 94, 0.25);
+      color: #4ade80;
+      border: 1px solid #4ade80;
+    }
+    .mark-badge-sankaku {
+      background: rgba(251, 191, 36, 0.22);
+      color: #fbbf24;
+      border: 1px solid #fbbf24;
+    }
+    .example-btn.has-maru {
+      border-color: rgba(74, 222, 128, 0.55);
+    }
+    .example-btn.has-sankaku {
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+    .example-btn.active {
+      border-color: var(--accent-green);
+      background: #132c28;
     }
 
     /* Main Workspace Grid */
@@ -1245,6 +1301,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               <button class="btn btn-sm btn-primary" id="btn-test-example">▶ 試し再生</button>
             </h3>
             <div class="nudge-row">
+              <span class="nudge-label">目印</span>
+              <button class="btn btn-sm mark-edit-btn" data-mark="〇">〇 はまった</button>
+              <button class="btn btn-sm mark-edit-btn" data-mark="△">△ 参考</button>
+              <button class="btn btn-sm mark-edit-btn" data-mark="">なし</button>
+            </div>
+            <div class="nudge-row">
               <span class="nudge-label">開始秒</span>
               <button class="btn btn-sm" data-target="example" data-field="start_sec" data-delta="-5">-5秒</button>
               <button class="btn btn-sm" data-target="example" data-field="start_sec" data-delta="-1">-1秒</button>
@@ -1374,6 +1436,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               if (Number.isFinite(eov.start_sec)) ex.start_sec = eov.start_sec;
               if (Number.isFinite(eov.end_sec)) ex.end_sec = eov.end_sec;
               if (typeof eov.praise_point === "string") ex.praise_point = eov.praise_point;
+              if (typeof eov.coach_mark === "string") ex.coach_mark = eov.coach_mark;
             });
           }
         });
@@ -1399,6 +1462,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 start_sec: ex.start_sec,
                 end_sec: ex.end_sec,
                 praise_point: ex.praise_point,
+                coach_mark: ex.coach_mark || "",
               })),
             })),
           };
@@ -1430,7 +1494,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       // Render Phase Filters
       function renderPhaseFilters() {
-        const phases = ["すべて", "攻撃", "守備", "攻守の切り替え", "個人技術"];
+        const phases = ["すべて", "〇△あり", "攻撃", "守備", "攻守の切り替え", "個人技術"];
         const el = document.getElementById("phase-filters");
         el.innerHTML = "";
         phases.forEach((ph) => {
@@ -1451,14 +1515,23 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         const el = document.getElementById("point-list");
         el.innerHTML = "";
         appData.points.forEach((pt, idx) => {
-          if (state.phaseFilter !== "すべて" && pt.phase !== state.phaseFilter) return;
+          const maruCnt = pt.examples.filter((e) => e.coach_mark === "〇").length;
+          const sanCnt = pt.examples.filter((e) => e.coach_mark === "△").length;
+          if (state.phaseFilter === "〇△あり") {
+            if (maruCnt === 0 && sanCnt === 0) return;
+          } else if (state.phaseFilter !== "すべて" && pt.phase !== state.phaseFilter) {
+            return;
+          }
+          const markBadges =
+            (maruCnt ? `<span class="mark-badge mark-badge-maru">〇${maruCnt}</span>` : "") +
+            (sanCnt ? `<span class="mark-badge mark-badge-sankaku">△${sanCnt}</span>` : "");
           const card = document.createElement("button");
           card.className = "point-card" + (idx === state.pointIndex ? " active" : "");
           card.dataset.pointId = pt.id;
           card.innerHTML = `
             <div class="card-head">
               <span class="card-id">${pt.id}</span>
-              <span class="phase-badge phase-${pt.phase}">${pt.phase}</span>
+              <div>${markBadges} <span class="phase-badge phase-${pt.phase}">${pt.phase}</span></div>
             </div>
             <div class="card-title">${pt.name}</div>
             <div class="card-slogan">「${pt.u8_slogan}」</div>
@@ -1515,7 +1588,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         // TV Caption
         document.getElementById("tv-slogan").textContent = `「${pt.u8_slogan}」`;
         if (ex) {
-          document.getElementById("tv-match-label").textContent = `【実例 ${state.exampleIndex + 1}/${pt.examples.length}】${ex.match_name}（${fmtMMSS(ex.start_sec)}–${fmtMMSS(ex.end_sec)}）`;
+          const markPrefix = ex.coach_mark ? `${ex.coach_mark} ` : "";
+          document.getElementById("tv-match-label").textContent = `【${markPrefix}実例 ${state.exampleIndex + 1}/${pt.examples.length}】${ex.match_name}（${fmtMMSS(ex.start_sec)}–${fmtMMSS(ex.end_sec)}）`;
           document.getElementById("tv-praise-text").textContent = ex.praise_point;
           document.getElementById("tv-excerpt-sub").textContent = `字幕抜粋：「${ex.commentary_excerpt}」`;
         } else {
@@ -1529,9 +1603,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         pillsEl.innerHTML = "";
         pt.examples.forEach((item, i) => {
           const pbtn = document.createElement("button");
-          pbtn.className = "ex-pill" + (i === state.exampleIndex ? " active" : "");
-          pbtn.textContent = `実例${i + 1}`;
-          pbtn.title = `${item.match_name} (${fmtMMSS(item.start_sec)}–${fmtMMSS(item.end_sec)})`;
+          const markCls = item.coach_mark === "〇" ? " mark-maru" : item.coach_mark === "△" ? " mark-sankaku" : "";
+          pbtn.className = "ex-pill" + markCls + (i === state.exampleIndex ? " active" : "");
+          pbtn.textContent = (item.coach_mark ? `${item.coach_mark} ` : "") + `実例${i + 1}`;
+          pbtn.title = `${item.coach_mark ? "[" + item.coach_mark + "] " : ""}${item.match_name} (${fmtMMSS(item.start_sec)}–${fmtMMSS(item.end_sec)})`;
           pbtn.addEventListener("click", () => {
             state.exampleIndex = i;
             renderStageInfo();
@@ -1557,10 +1632,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         tabsEl.innerHTML = "";
         pt.examples.forEach((item, i) => {
           const btn = document.createElement("button");
-          btn.className = "example-btn" + (i === state.exampleIndex ? " active" : "");
+          const cardMarkCls = item.coach_mark === "〇" ? " has-maru" : item.coach_mark === "△" ? " has-sankaku" : "";
+          const badgeHtml =
+            item.coach_mark === "〇"
+              ? `<span class="mark-badge mark-badge-maru">〇 おすすめ</span>`
+              : item.coach_mark === "△"
+              ? `<span class="mark-badge mark-badge-sankaku">△ 参考</span>`
+              : "";
+          btn.className = "example-btn" + cardMarkCls + (i === state.exampleIndex ? " active" : "");
           btn.innerHTML = `
             <div class="ex-top">
-              <span>実例 #${i + 1}</span>
+              <span>実例 #${i + 1} ${badgeHtml}</span>
               <span>${item.confidence_label} (${item.confidence_pct}%)</span>
             </div>
             <div class="ex-match">${item.match_name}</div>
@@ -1606,6 +1688,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           document.getElementById("input-praise").disabled = true;
         }
         document.getElementById("input-slogan").value = pt.u8_slogan;
+        const curMark = ex ? (ex.coach_mark || "") : "";
+        document.querySelectorAll(".mark-edit-btn").forEach((b) => {
+          b.classList.toggle("btn-active", b.dataset.mark === curMark);
+          b.disabled = !ex;
+        });
       }
 
       function updateStageBadges() {
@@ -2140,6 +2227,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         });
         document.querySelectorAll("[data-setnow]").forEach((btn) => {
           btn.addEventListener("click", () => setFromCurrentPlayerTime(btn.dataset.setnow));
+        });
+        document.querySelectorAll(".mark-edit-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const ex = currentExample();
+            if (!ex) return;
+            ex.coach_mark = btn.dataset.mark;
+            saveOverrides("目印を保存");
+            renderPointList();
+            renderStageInfo();
+          });
         });
 
         document.getElementById("btn-test-theory").addEventListener("click", () => playSingle("theory"));

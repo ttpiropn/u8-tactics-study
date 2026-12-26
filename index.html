@@ -151,6 +151,32 @@
       border-color: #fde68a !important;
     }
     .btn-sm { padding: 6px 10px; font-size: 0.82rem; border-radius: 8px; }
+    .ex-pills {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+      background: #0b1220;
+      padding: 3px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .ex-pill {
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background: transparent;
+      color: var(--text-sub);
+    }
+    .ex-pill:hover {
+      background: var(--bg-card-hover);
+      color: #fff;
+    }
+    .ex-pill.active {
+      background: var(--accent-green);
+      color: #052e16;
+    }
 
     /* Main Workspace Grid */
     .layout {
@@ -809,6 +835,10 @@
         padding: 5px 8px;
         font-size: 0.76rem;
       }
+      body.theater-mode .ex-pill {
+        padding: 4px 7px;
+        font-size: 0.74rem;
+      }
       body.theater-mode .tv-caption-box {
         grid-area: caption;
         height: 100%;
@@ -932,9 +962,10 @@
       <!-- Playback Controls -->
       <div class="controls-bar">
         <div class="ctrl-group">
-          <button class="btn btn-primary" id="btn-play-seq">▶ 理論 → 実例 連続再生</button>
-          <button class="btn btn-blue" id="btn-play-theory">📘 理論だけ見る</button>
-          <button class="btn" id="btn-play-example">⚽ 実例だけ見る</button>
+          <button class="btn btn-primary" id="btn-play-seq">▶ 理論 → 全実例 連続</button>
+          <button class="btn btn-blue" id="btn-play-theory">📘 理論だけ</button>
+          <button class="btn" id="btn-play-example">⚽ 実例だけ</button>
+          <div class="ex-pills" id="quick-example-pills" aria-label="実例番号の切替"></div>
           <span id="bonus-btn-slot"></span>
         </div>
 
@@ -1082,7 +1113,7 @@
 
   <!-- Embedded Dataset -->
   <script id="tactics-data" type="application/json">{
-  "generated_at": "2026-12-26 13:32",
+  "generated_at": "2026-12-26 13:58",
   "title": "U-8 サッカー戦術 理論×実例 比較プレイヤー",
   "source_channel": "MAESTRO LESSONS",
   "points": [
@@ -2329,7 +2360,7 @@
         // TV Caption
         document.getElementById("tv-slogan").textContent = `「${pt.u8_slogan}」`;
         if (ex) {
-          document.getElementById("tv-match-label").textContent = `${ex.match_name}（${fmtMMSS(ex.start_sec)}–${fmtMMSS(ex.end_sec)}）`;
+          document.getElementById("tv-match-label").textContent = `【実例 ${state.exampleIndex + 1}/${pt.examples.length}】${ex.match_name}（${fmtMMSS(ex.start_sec)}–${fmtMMSS(ex.end_sec)}）`;
           document.getElementById("tv-praise-text").textContent = ex.praise_point;
           document.getElementById("tv-excerpt-sub").textContent = `字幕抜粋：「${ex.commentary_excerpt}」`;
         } else {
@@ -2337,6 +2368,22 @@
           document.getElementById("tv-praise-text").textContent = pt.purpose;
           document.getElementById("tv-excerpt-sub").textContent = "";
         }
+
+        // Always-visible quick Example #1..#4 pills in control bar (works in Theater & iPhone mode)
+        const pillsEl = document.getElementById("quick-example-pills");
+        pillsEl.innerHTML = "";
+        pt.examples.forEach((item, i) => {
+          const pbtn = document.createElement("button");
+          pbtn.className = "ex-pill" + (i === state.exampleIndex ? " active" : "");
+          pbtn.textContent = `実例${i + 1}`;
+          pbtn.title = `${item.match_name} (${fmtMMSS(item.start_sec)}–${fmtMMSS(item.end_sec)})`;
+          pbtn.addEventListener("click", () => {
+            state.exampleIndex = i;
+            renderStageInfo();
+            playSingle("example");
+          });
+          pillsEl.appendChild(pbtn);
+        });
 
         // Bonus buttons (NG / Quiz)
         const bonusSlot = document.getElementById("bonus-btn-slot");
@@ -2418,10 +2465,14 @@
           shell.classList.add("playing-theory");
           praiseTag.textContent = "📘 まずは理論をチェック！（次に実例プレー）";
         } else if (state.stage === "example") {
+          const totalEx = currentPoint().examples.length;
+          const exNo = state.exampleIndex + 1;
           ind.className = "step-indicator step-example";
-          ind.textContent = state.mode === "sequence" ? "② 全日本U-12 実例プレーを再生中" : "⚽ 実例（全日本U-12）を再生中";
+          ind.textContent = state.mode === "sequence"
+            ? `② 実例 ${exNo}/${totalEx} を再生中（全日本U-12）`
+            : `⚽ 実例 ${exNo}/${totalEx} を再生中（全日本U-12）`;
           shell.classList.add("playing-example");
-          praiseTag.textContent = "⭐ 解説者がほめたポイント";
+          praiseTag.textContent = `⭐ 解説者がほめたポイント（実例 ${exNo}/${totalEx}）`;
         } else if (state.stage === "bonus") {
           ind.className = "step-indicator step-bonus";
           ind.textContent = state.activeClip ? state.activeClip.label : "補足クリップ再生中";
@@ -2469,6 +2520,8 @@
       function startSequence() {
         clearTransition();
         state.mode = "sequence";
+        state.exampleIndex = 0;
+        renderStageInfo();
         playClipStage("theory");
       }
 
@@ -2589,15 +2642,16 @@
         try { player && player.pauseVideo(); } catch (_) {}
 
         if (state.mode === "sequence" && state.stage === "theory") {
+          const pt = currentPoint();
           const ex = currentExample();
           if (ex) {
             showOverlay(
-              "次は 実例プレー（全日本U-12）！",
+              `次は 実例 1/${pt.examples.length}（全日本U-12）！`,
               ex.match_name,
-              `合言葉：「${currentPoint().u8_slogan}」`,
+              `合言葉：「${pt.u8_slogan}」`,
               [
                 {
-                  label: "▶ 今すぐ実例を再生",
+                  label: `▶ 今すぐ実例 1/${pt.examples.length} を再生`,
                   cls: "btn-primary",
                   fn: () => {
                     clearTransition();
@@ -2622,6 +2676,53 @@
           }
         }
 
+        // In sequence mode, automatically continue to the next example (#2 -> #3 -> #4)
+        const ptNow = currentPoint();
+        if (state.mode === "sequence" && state.stage === "example" && state.exampleIndex + 1 < ptNow.examples.length) {
+          const nextIdx = state.exampleIndex + 1;
+          const nextEx = ptNow.examples[nextIdx];
+          showOverlay(
+            `次は 実例 ${nextIdx + 1}/${ptNow.examples.length}（全日本U-12）！`,
+            nextEx.match_name,
+            `合言葉：「${ptNow.u8_slogan}」`,
+            [
+              {
+                label: `▶ 今すぐ実例 ${nextIdx + 1}/${ptNow.examples.length} を再生`,
+                cls: "btn-primary",
+                fn: () => {
+                  clearTransition();
+                  state.exampleIndex = nextIdx;
+                  renderStageInfo();
+                  playClipStage("example");
+                },
+              },
+              {
+                label: "⏹ ここで止める",
+                cls: "",
+                fn: () => {
+                  clearTransition();
+                  hideOverlay();
+                },
+              },
+              {
+                label: "🔁 今の実例をもう1回",
+                cls: "btn-blue",
+                fn: () => {
+                  clearTransition();
+                  loadAndPlay(clip);
+                },
+              },
+            ]
+          );
+          state.transitionTimer = setTimeout(() => {
+            state.transitionTimer = null;
+            state.exampleIndex = nextIdx;
+            renderStageInfo();
+            playClipStage("example");
+          }, 2200);
+          return;
+        }
+
         // Loop enabled?
         if (state.loop) {
           if (state.mode === "sequence") {
@@ -2632,13 +2733,25 @@
           return;
         }
 
-        // Completed -> freeze nicely with action buttons
-        const isLast = state.pointIndex >= appData.points.length - 1;
-        const btns = [
-          { label: "🔁 このシーンをもう1回", cls: "btn-primary", fn: () => loadAndPlay(clip) },
-          { label: "▶ 理論→実例を最初から", cls: "btn-blue", fn: startSequence },
-        ];
-        if (!isLast) {
+        // Completed -> freeze nicely with action buttons (including Next Example when available)
+        const isLastPoint = state.pointIndex >= appData.points.length - 1;
+        const hasNextExample = state.stage === "example" && state.exampleIndex + 1 < ptNow.examples.length;
+        const btns = [];
+        if (hasNextExample) {
+          const nextIdx = state.exampleIndex + 1;
+          btns.push({
+            label: `▶ 次の実例（${nextIdx + 1}/${ptNow.examples.length}）を見る`,
+            cls: "btn-primary",
+            fn: () => {
+              state.exampleIndex = nextIdx;
+              renderStageInfo();
+              playSingle("example");
+            },
+          });
+        }
+        btns.push({ label: "🔁 このシーンをもう1回", cls: hasNextExample ? "" : "btn-primary", fn: () => loadAndPlay(clip) });
+        btns.push({ label: "▶ 理論→全実例を最初から", cls: "btn-blue", fn: startSequence });
+        if (!isLastPoint) {
           btns.push({
             label: "次の戦術へ ▶",
             cls: "btn-amber",
@@ -2646,8 +2759,10 @@
           });
         }
         showOverlay(
-          "クリップ再生完了！",
-          `合言葉：「${currentPoint().u8_slogan}」`,
+          state.stage === "example"
+            ? `実例 ${state.exampleIndex + 1}/${ptNow.examples.length} 再生完了！`
+            : "クリップ再生完了！",
+          `合言葉：「${ptNow.u8_slogan}」`,
           state.stage === "example" && currentExample()
             ? currentExample().praise_point
             : "みんなでポイントを確認しよう！",

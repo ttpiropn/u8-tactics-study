@@ -1,0 +1,16 @@
+{
+  "name": "U-8 サッカー戦術 理論×実例プレイヤー",
+  "short_name": "U-8戦術",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070d19",
+  "theme_color": "#070d19",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

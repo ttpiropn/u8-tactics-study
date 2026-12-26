@@ -1,0 +1,3029 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-26T13:09:32",
+  "offset_rule": {
+    "lead_before_hit_sec": 12,
+    "trail_after_comment_sec": 5,
+    "max_clip_duration_sec": 30
+  },
+  "processing_log": [
+    {
+      "video_id": "6KClWe3WUQs",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "format": "full",
+      "youtube_title": "【オンデマンド】Match No.87：サガン鳥栖vs.ソレッソ熊本｜決勝｜JFA 第49回全日本U-12サッカー選手権大会",
+      "length_sec": 3535,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 1125,
+      "speech_chars": 19198,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "CdhCOIZvl48",
+      "url": "https://www.youtube.com/watch?v=CdhCOIZvl48",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "match_name": "第49回 決勝（ハイライト）サガン鳥栖 vs ソレッソ熊本",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】Match No.87：サガン鳥栖 vs. ソレッソ熊本｜決勝｜JFA 第49回全日本U-12サッカー選手権大会",
+      "length_sec": 485,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 139,
+      "speech_chars": 1889,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "Dpd0bICWadY",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "format": "full",
+      "youtube_title": "【LIVE】Match No.85：FCトリアネーロ町田 (東京都２)vs. サガン鳥栖 (佐賀県)｜準決勝｜JFA 第49回全日本U-12サッカー選手権大会",
+      "length_sec": 3510,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 949,
+      "speech_chars": 16072,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "uclej78Doos",
+      "url": "https://www.youtube.com/watch?v=uclej78Doos",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "match_name": "第49回 準決勝（ハイライト）FCトリアネーロ町田 vs サガン鳥栖",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】Match No.85：ＦＣトリアネーロ町田 vs. サガン鳥栖｜準決勝｜JFA 第49回全日本U-12サッカー選手権大会",
+      "length_sec": 446,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 134,
+      "speech_chars": 2227,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "GWzEsMQWqfE",
+      "url": "https://www.youtube.com/watch?v=GWzEsMQWqfE",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "match_name": "第49回 準決勝（ハイライト）川崎フロンターレ vs ソレッソ熊本",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】Match No.86：川崎フロンターレ vs. ソレッソ熊本｜準決勝｜JFA 第49回全日本U-12サッカー選手権大会",
+      "length_sec": 333,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 102,
+      "speech_chars": 1470,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "9DfVVZ1zNrs",
+      "url": "https://www.youtube.com/watch?v=9DfVVZ1zNrs",
+      "tournament": "第48回全日本U-12",
+      "match_name": "第48回 決勝（ハイライト）バディーSC vs 東京ヴェルディジュニア",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】Match No.87：バディーＳＣ vs. 東京ヴェルディジュニア｜決勝｜JFA 第48回全日本U-12サッカー選手権大会",
+      "length_sec": 679,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 159,
+      "speech_chars": 2007,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "T4sQJZVEsgE",
+      "url": "https://www.youtube.com/watch?v=T4sQJZVEsgE",
+      "tournament": "第47回全日本U-12",
+      "match_name": "第47回 決勝（ハイライト）FCアロンザ vs ソレッソ熊本",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】決勝 ＦＣアロンザ (愛知県)vs. ソレッソ熊本 (熊本県)｜Match No.87｜JFA 第47回全日本U-12サッカー選手権大会",
+      "length_sec": 400,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 104,
+      "speech_chars": 1439,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "1srti9TNhF4",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "tournament": "第46回全日本U-12",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "format": "full",
+      "youtube_title": "【フルマッチ】決勝  柏レイソル(千葉県) vs. レジスタＦＣ(埼玉県)｜JFA 第46回全日本U-12サッカー選手権大会",
+      "length_sec": 2637,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 860,
+      "speech_chars": 11395,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "OeHilHsKDoo",
+      "url": "https://www.youtube.com/watch?v=OeHilHsKDoo",
+      "tournament": "第46回全日本U-12",
+      "match_name": "第46回 決勝（ハイライト）柏レイソル vs レジスタFC",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】決勝  柏レイソル(千葉県) vs. レジスタＦＣ(埼玉県)｜JFA 第46回全日本U-12サッカー選手権大会",
+      "length_sec": 394,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 91,
+      "speech_chars": 836,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "9qT2fFRbp8Y",
+      "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+      "tournament": "第45回全日本U-12",
+      "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+      "format": "full",
+      "youtube_title": "【フルマッチ】決勝 鹿島アントラーズ vs. レジスタＦＣ｜JFA 第45回全日本U-12サッカー選手権大会",
+      "length_sec": 2527,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 257,
+      "speech_chars": 9961,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "0VGXZfWvARs",
+      "url": "https://www.youtube.com/watch?v=0VGXZfWvARs",
+      "tournament": "第45回全日本U-12",
+      "match_name": "第45回 決勝（ハイライト）鹿島アントラーズ vs レジスタFC",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】決勝 鹿島アントラーズ vs. レジスタＦＣ｜JFA 第45回全日本U-12サッカー選手権大会",
+      "length_sec": 360,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 94,
+      "speech_chars": 1174,
+      "skip_reason": ""
+    },
+    {
+      "video_id": "H6srCHObRPE",
+      "url": "https://www.youtube.com/watch?v=H6srCHObRPE",
+      "tournament": "第45回全日本U-12",
+      "match_name": "第45回 準決勝（ハイライト）レジスタFC vs 横河武蔵野FC",
+      "format": "highlight",
+      "youtube_title": "【ハイライト】準決勝 レジスタＦＣ vs. 横河武蔵野ＦＣ｜JFA 第45回全日本U-12サッカー選手権大会",
+      "length_sec": 412,
+      "status": "ok",
+      "caption_type": "asr_ja",
+      "segment_count": 55,
+      "speech_chars": 925,
+      "skip_reason": ""
+    }
+  ],
+  "clips_by_point": {
+    "T01": [
+      {
+        "point_id": "T01",
+        "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+        "phase": "攻撃",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1361s",
+        "hit_sec": 1372.7,
+        "comment_end_sec": 1376.5,
+        "clip_start_sec": 1361,
+        "clip_end_sec": 1382,
+        "clip_duration_sec": 21,
+        "clip_range_label": "22:41–23:02",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 12.5,
+        "matched_keywords": {
+          "primary": [
+            "逆サイドの展開"
+          ],
+          "synonyms": [
+            "逆サイド"
+          ],
+          "context": [
+            "空いてる",
+            "スペース",
+            "展開"
+          ],
+          "analyst_cues": [
+            "と思います",
+            "考え方"
+          ]
+        },
+        "commentary_excerpt": "ました全体的にやっぱレジスタボールサイドによるのでそこでキープした後逆サイドの展開っていうところ狙った方がスペースが空いてるっていう考え方だと思いますけど"
+      },
+      {
+        "point_id": "T01",
+        "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1187s",
+        "hit_sec": 1199.4,
+        "comment_end_sec": 1204.3,
+        "clip_start_sec": 1187,
+        "clip_end_sec": 1209,
+        "clip_duration_sec": 22,
+        "clip_range_label": "19:47–20:09",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 11.9,
+        "matched_keywords": {
+          "primary": [
+            "逆サイドへ展開"
+          ],
+          "synonyms": [
+            "逆サイド",
+            "開けさせる"
+          ],
+          "context": [
+            "展開"
+          ],
+          "analyst_cues": [
+            "ますよね"
+          ]
+        },
+        "commentary_excerpt": "10番が足です。自分が出てくることによって相手も来るのでわざと開けさせるような寄り方してますよね。なるほど。そこまで考えてた。左サイドから足中に入ってきて逆サイドへ展開。"
+      },
+      {
+        "point_id": "T01",
+        "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+        "phase": "攻撃",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1502s",
+        "hit_sec": 1513.7,
+        "comment_end_sec": 1519.6,
+        "clip_start_sec": 1502,
+        "clip_end_sec": 1525,
+        "clip_duration_sec": 23,
+        "clip_range_label": "25:02–25:25",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 11.5,
+        "matched_keywords": {
+          "primary": [
+            "逆サイド展開"
+          ],
+          "synonyms": [
+            "逆サイド"
+          ],
+          "context": [
+            "スペース",
+            "展開"
+          ],
+          "analyst_cues": [
+            "冷静",
+            "しっかり"
+          ]
+        },
+        "commentary_excerpt": "清川冷静にしっかりとボールを持ち直します柏レイソルU12岡本縦にスペースがありますここをどう使うか運んでいく中逆サイド展開この辺り"
+      },
+      {
+        "point_id": "T01",
+        "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+        "phase": "攻撃",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1656s",
+        "hit_sec": 1668.1,
+        "comment_end_sec": 1671.2,
+        "clip_start_sec": 1656,
+        "clip_end_sec": 1676,
+        "clip_duration_sec": 20,
+        "clip_range_label": "27:36–27:56",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.9,
+        "matched_keywords": {
+          "primary": [
+            "逆サイド展開"
+          ],
+          "synonyms": [
+            "逆サイド",
+            "展開します"
+          ],
+          "context": [
+            "スペース",
+            "展開"
+          ],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "抑えています高橋ここも縦にスペースがある14番の深谷とのコンビネーションはどうか深谷さあ逆サイド展開します"
+      }
+    ],
+    "T02": [
+      {
+        "point_id": "T02",
+        "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=3114s",
+        "hit_sec": 3126.1,
+        "comment_end_sec": 3131.1,
+        "clip_start_sec": 3114,
+        "clip_end_sec": 3136,
+        "clip_duration_sec": 22,
+        "clip_range_label": "51:54–52:16",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 96,
+        "raw_score": 9.9,
+        "matched_keywords": {
+          "primary": [
+            "トラップの"
+          ],
+          "synonyms": [
+            "トラップ",
+            "引き込み方"
+          ],
+          "context": [
+            "足元"
+          ],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "この時間になっても全く足元ミスがありません。裏に抜け出せるかオフサイドか。竹引き込み方ね。トラップのね。"
+      },
+      {
+        "point_id": "T02",
+        "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=473s",
+        "hit_sec": 485.0,
+        "comment_end_sec": 489.2,
+        "clip_start_sec": 473,
+        "clip_end_sec": 494,
+        "clip_duration_sec": 21,
+        "clip_range_label": "07:53–08:14",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 95,
+        "raw_score": 9.7,
+        "matched_keywords": {
+          "primary": [],
+          "synonyms": [
+            "トラップ",
+            "タッチが伸び"
+          ],
+          "context": [
+            "プレッシャー",
+            "奪われる"
+          ],
+          "analyst_cues": [
+            "ますよね",
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "…シャーも早く感じる中でその中で技術ってかなり必要になってくるんではないでしょうか。ですね。あの、ピッチも少し狭いので、ええ、こう、少しこうトラップだったり、え、タッチが伸びてしまうとすぐ奪われるんですけど、その調整がもうできてますよね。"
+      },
+      {
+        "point_id": "T02",
+        "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+        "phase": "攻撃",
+        "video_id": "9DfVVZ1zNrs",
+        "match_name": "第48回 決勝（ハイライト）バディーSC vs 東京ヴェルディジュニア",
+        "tournament": "第48回全日本U-12",
+        "format": "highlight",
+        "url": "https://www.youtube.com/watch?v=9DfVVZ1zNrs",
+        "jump_url": "https://www.youtube.com/watch?v=9DfVVZ1zNrs&t=58s",
+        "hit_sec": 70.4,
+        "comment_end_sec": 77.3,
+        "clip_start_sec": 58,
+        "clip_end_sec": 82,
+        "clip_duration_sec": 24,
+        "clip_range_label": "00:58–01:22",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 85,
+        "raw_score": 6.8,
+        "matched_keywords": {
+          "primary": [
+            "入れ替わった"
+          ],
+          "synonyms": [],
+          "context": [],
+          "analyst_cues": [
+            "ですよね",
+            "見事"
+          ]
+        },
+        "commentary_excerpt": "入れお入れ替わった14番の部シュートまで行くう部が1人でシュートまで行きましたった状態でも見事なターン決めましたねはいこのチャンスを逃さないとこですよねうん"
+      },
+      {
+        "point_id": "T02",
+        "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1314s",
+        "hit_sec": 1326.0,
+        "comment_end_sec": 1331.4,
+        "clip_start_sec": 1314,
+        "clip_end_sec": 1336,
+        "clip_duration_sec": 22,
+        "clip_range_label": "21:54–22:16",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 85,
+        "raw_score": 6.5,
+        "matched_keywords": {
+          "primary": [
+            "ファーストタッチ"
+          ],
+          "synonyms": [],
+          "context": [],
+          "analyst_cues": [
+            "対応"
+          ]
+        },
+        "commentary_excerpt": "番の湯がよく対応しました。もう後ろこう行かれてるんですけど足伸ばしましたね。2番の湯体勢です。対人能力が高いディフェンダーけ出した。久のファーストタッチ。"
+      }
+    ],
+    "T03": [
+      {
+        "point_id": "T03",
+        "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+        "phase": "攻撃",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=1089s",
+        "hit_sec": 1100.6,
+        "comment_end_sec": 1101.8,
+        "clip_start_sec": 1089,
+        "clip_end_sec": 1107,
+        "clip_duration_sec": 18,
+        "clip_range_label": "18:09–18:27",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 14.7,
+        "matched_keywords": {
+          "primary": [
+            "カットインから"
+          ],
+          "synonyms": [
+            "カットイン",
+            "持ち方うまい"
+          ],
+          "context": [
+            "サイド",
+            "中央",
+            "ドリブル",
+            "突破"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "うまい"
+          ]
+        },
+        "commentary_excerpt": "11番のや中央には2人ファーサイド1枚フリーになっているやのシュートカットインからのシュートでした。いや君の持ち方うまいですよね。仕掛けのドリブル入れながらスピードアップして突破がってシュートまで持っていく形ですよね。"
+      },
+      {
+        "point_id": "T03",
+        "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+        "phase": "攻撃",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=752s",
+        "hit_sec": 763.8,
+        "comment_end_sec": 768.9,
+        "clip_start_sec": 752,
+        "clip_end_sec": 774,
+        "clip_duration_sec": 22,
+        "clip_range_label": "12:32–12:54",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 95,
+        "raw_score": 9.7,
+        "matched_keywords": {
+          "primary": [
+            "中にカットイン"
+          ],
+          "synonyms": [
+            "カットイン"
+          ],
+          "context": [
+            "サイド",
+            "中央",
+            "突破"
+          ],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "レンがボールを拾うさあ先ほど高橋の突破からチャンスが生まれた中にカットインしていきます6番の佐藤司から右サイドA13番の中根からクロス中央渡辺かどうか"
+      },
+      {
+        "point_id": "T03",
+        "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+        "phase": "攻撃",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1281s",
+        "hit_sec": 1293.5,
+        "comment_end_sec": 1296.1,
+        "clip_start_sec": 1281,
+        "clip_end_sec": 1301,
+        "clip_duration_sec": 20,
+        "clip_range_label": "21:21–21:41",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 84,
+        "raw_score": 7.7,
+        "matched_keywords": {
+          "primary": [
+            "中にカットイン"
+          ],
+          "synonyms": [
+            "カットイン"
+          ],
+          "context": [
+            "サイド"
+          ],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "後半に入っていますさあ10番の稲田にボールが入る左サイド展開始まりする再度高い血を取ります今の高橋中にカットイン右足クロスカーどうか"
+      },
+      {
+        "point_id": "T03",
+        "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=2946s",
+        "hit_sec": 2957.9,
+        "comment_end_sec": 2963.1,
+        "clip_start_sec": 2946,
+        "clip_end_sec": 2968,
+        "clip_duration_sec": 22,
+        "clip_range_label": "49:06–49:28",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 85,
+        "raw_score": 7.3,
+        "matched_keywords": {
+          "primary": [
+            "内側に持ち出"
+          ],
+          "synonyms": [],
+          "context": [],
+          "analyst_cues": [
+            "うまい",
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "うまい。さあ、抜ける。が抜けるがゴールキーパー飛び出しています。はい。で、内側に持ち出した。そうですね。"
+      }
+    ],
+    "T04": [
+      {
+        "point_id": "T04",
+        "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+        "phase": "攻撃",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=576s",
+        "hit_sec": 587.9,
+        "comment_end_sec": 592.4,
+        "clip_start_sec": 576,
+        "clip_end_sec": 597,
+        "clip_duration_sec": 21,
+        "clip_range_label": "09:36–09:57",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 11.5,
+        "matched_keywords": {
+          "primary": [
+            "縦入れてワツ"
+          ],
+          "synonyms": [
+            "3人絡み"
+          ],
+          "context": [
+            "サイド",
+            "突破"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "んですよね",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "トリアネロ町田先生です。いつの間にかのポジション取ってるんですよね。もっと低い位置にいるんですけどもサイドにボールが入ってからのこの中央突破ですよね。この後縦入れてワツ3人絡みですからね。"
+      },
+      {
+        "point_id": "T04",
+        "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+        "phase": "攻撃",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1522s",
+        "hit_sec": 1533.8,
+        "comment_end_sec": 1538.9,
+        "clip_start_sec": 1522,
+        "clip_end_sec": 1544,
+        "clip_duration_sec": 22,
+        "clip_range_label": "25:22–25:44",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.5,
+        "matched_keywords": {
+          "primary": [
+            "ワンツー"
+          ],
+          "synonyms": [
+            "コンビネーション"
+          ],
+          "context": [
+            "サイド"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "すごい"
+          ]
+        },
+        "commentary_excerpt": "結構ワンツーが多かったイメージなのでサイドからこうワンツーを増やしていくのすごいいいのかなと思ったんですけどそのあたりのコンビネーションも含めてこのサイドの高橋くんと右の岡本君ですよね"
+      },
+      {
+        "point_id": "T04",
+        "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+        "phase": "攻撃",
+        "video_id": "uclej78Doos",
+        "match_name": "第49回 準決勝（ハイライト）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "highlight",
+        "url": "https://www.youtube.com/watch?v=uclej78Doos",
+        "jump_url": "https://www.youtube.com/watch?v=uclej78Doos&t=188s",
+        "hit_sec": 200.0,
+        "comment_end_sec": 210.1,
+        "clip_start_sec": 188,
+        "clip_end_sec": 215,
+        "clip_duration_sec": 27,
+        "clip_range_label": "03:08–03:35",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.2,
+        "matched_keywords": {
+          "primary": [
+            "ダイレクトで裏"
+          ],
+          "synonyms": [
+            "3人絡み"
+          ],
+          "context": [
+            "裏",
+            "ダイレクト"
+          ],
+          "analyst_cues": [
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "3人絡みですからね。先制はFCトリアネードロ町田ダイレクトで裏え。"
+      },
+      {
+        "point_id": "T04",
+        "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1592s",
+        "hit_sec": 1604.2,
+        "comment_end_sec": 1609.3,
+        "clip_start_sec": 1592,
+        "clip_end_sec": 1614,
+        "clip_duration_sec": 22,
+        "clip_range_label": "26:32–26:54",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 84,
+        "raw_score": 7.5,
+        "matched_keywords": {
+          "primary": [],
+          "synonyms": [
+            "当てて"
+          ],
+          "context": [
+            "崩す",
+            "狭いエリア"
+          ],
+          "analyst_cues": [
+            "コントロール",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "それだけ受信があるってことですからね。広川監督もこだわってきて、その狭いエリアを崩すっていうのを選手たちが実現しています。丁寧コントロールが本当にうん。ここも松田に当てて"
+      }
+    ],
+    "T05": [
+      {
+        "point_id": "T05",
+        "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+        "phase": "攻撃",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=1145s",
+        "hit_sec": 1156.9,
+        "comment_end_sec": 1161.4,
+        "clip_start_sec": 1145,
+        "clip_end_sec": 1166,
+        "clip_duration_sec": 21,
+        "clip_range_label": "19:05–19:26",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 19.7,
+        "matched_keywords": {
+          "primary": [
+            "間に顔を出",
+            "ラインの間",
+            "フェンスラインの間"
+          ],
+          "synonyms": [
+            "空いている選手を作",
+            "いい距離感"
+          ],
+          "context": [],
+          "analyst_cues": [
+            "ますよね",
+            "いい距離感"
+          ]
+        },
+        "commentary_excerpt": "いい距離感で持ちつ空いている選手を作っていくことができるかサガンタス10番の足は現在この位置フェンスラインの間に顔を出しています。うん。ちょっと前出てくとやっぱり少がいるのでもあの受けづらくなるっていうとこで警戒してますよね。"
+      },
+      {
+        "point_id": "T05",
+        "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1596s",
+        "hit_sec": 1607.6,
+        "comment_end_sec": 1611.3,
+        "clip_start_sec": 1596,
+        "clip_end_sec": 1616,
+        "clip_duration_sec": 20,
+        "clip_range_label": "26:36–26:56",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 84,
+        "raw_score": 8.7,
+        "matched_keywords": {
+          "primary": [
+            "2人で挟んで"
+          ],
+          "synonyms": [
+            "挟んで"
+          ],
+          "context": [
+            "2人",
+            "追い込まれ"
+          ],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "うん。ここも松田に当てて追い込まれる。さあ、2人で挟んでボールを取り返しました。サガンタスアンダー"
+      },
+      {
+        "point_id": "T05",
+        "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+        "phase": "攻撃",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=719s",
+        "hit_sec": 731.1,
+        "comment_end_sec": 734.1,
+        "clip_start_sec": 719,
+        "clip_end_sec": 739,
+        "clip_duration_sec": 20,
+        "clip_range_label": "11:59–12:19",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 84,
+        "raw_score": 8.7,
+        "matched_keywords": {
+          "primary": [
+            "2枚かわせ"
+          ],
+          "synonyms": [
+            "ダイレクトパス"
+          ],
+          "context": [
+            "ダイレクト",
+            "パス"
+          ],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "番の安倍。うん。取り返しました。サガントスU12枚かわせ5番の百崎から右へ。ダイレクトパス。"
+      },
+      {
+        "point_id": "T05",
+        "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+        "phase": "攻撃",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=1882s",
+        "hit_sec": 1893.7,
+        "comment_end_sec": 1899.6,
+        "clip_start_sec": 1882,
+        "clip_end_sec": 1905,
+        "clip_duration_sec": 23,
+        "clip_range_label": "31:22–31:45",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 84,
+        "raw_score": 7.5,
+        "matched_keywords": {
+          "primary": [],
+          "synonyms": [
+            "ダイレクトパス"
+          ],
+          "context": [
+            "ダイレクト",
+            "パス"
+          ],
+          "analyst_cues": [
+            "素晴らしい",
+            "ですね",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "そうですね。そこでしトアネロの10番のシジ司君のポジションを少し高い位置にしながらっていうところの得点ですからね。このシーン11番の森岡も素晴らしいダイレクトパスでしたね。"
+      }
+    ],
+    "T06": [
+      {
+        "point_id": "T06",
+        "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1492s",
+        "hit_sec": 1504.3,
+        "comment_end_sec": 1511.9,
+        "clip_start_sec": 1492,
+        "clip_end_sec": 1517,
+        "clip_duration_sec": 25,
+        "clip_range_label": "24:52–25:17",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.7,
+        "matched_keywords": {
+          "primary": [
+            "ゆっくりとボールを後ろから繋"
+          ],
+          "synonyms": [
+            "後ろから繋"
+          ],
+          "context": [
+            "キーパー",
+            "強弱"
+          ],
+          "analyst_cues": [
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "ゆっくりとボールを後ろから繋いでいきます。この辺の強弱を持てますからね、サガントスは。そしてここで一気に詰めて右サイドを突破。中央には2枚入っているよ。ゴールキーパーキャッチしました。"
+      },
+      {
+        "point_id": "T06",
+        "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+        "phase": "攻撃",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=685s",
+        "hit_sec": 696.7,
+        "comment_end_sec": 704.4,
+        "clip_start_sec": 685,
+        "clip_end_sec": 709,
+        "clip_duration_sec": 24,
+        "clip_range_label": "11:25–11:49",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.5,
+        "matched_keywords": {
+          "primary": [
+            "やり直し組み立て"
+          ],
+          "synonyms": [
+            "やり直し"
+          ],
+          "context": [
+            "広げます"
+          ],
+          "analyst_cues": [
+            "意識",
+            "ですね",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "やり直し組み立てですね。広げます。シュート。緑シュート。このセカンドも拾えますからね。お互いですね。意識高いですね。ミドルシュートは5番の福龍。昨日まではセンターフォワードに入っていた選手が、今日はセンターバック。あっという間にゴール前…"
+      },
+      {
+        "point_id": "T06",
+        "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1599s",
+        "hit_sec": 1611.3,
+        "comment_end_sec": 1622.6,
+        "clip_start_sec": 1599,
+        "clip_end_sec": 1628,
+        "clip_duration_sec": 29,
+        "clip_range_label": "26:39–27:08",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 80,
+        "raw_score": 6.7,
+        "matched_keywords": {
+          "primary": [
+            "後ろから作り直"
+          ],
+          "synonyms": [
+            "作り直し"
+          ],
+          "context": [],
+          "analyst_cues": []
+        },
+        "commentary_excerpt": "追い込まれる。さあ、2人で挟んでボールを取り返しました。サガンタスアンダー12。しかしキープすることはできません。後ろから作り直していきます。"
+      },
+      {
+        "point_id": "T06",
+        "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+        "phase": "攻撃",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=936s",
+        "hit_sec": 948.0,
+        "comment_end_sec": 952.4,
+        "clip_start_sec": 936,
+        "clip_end_sec": 957,
+        "clip_duration_sec": 21,
+        "clip_range_label": "15:36–15:57",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 79,
+        "raw_score": 6.5,
+        "matched_keywords": {
+          "primary": [],
+          "synonyms": [
+            "組み立てる場所を"
+          ],
+          "context": [
+            "最終ライン"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "ポイント",
+            "判断"
+          ]
+        },
+        "commentary_excerpt": "組み立てる場所をやっぱ最終ラインにしたいんでしょうね。最初からこう相手の嫌なところにいるんじゃなくて後からみたいな。そうですよね。後ろからそれをしかも多分自分で判断できるっていうところがポイントですよね。うん。前半ここまでまだスコア動い…"
+      }
+    ],
+    "T07": [
+      {
+        "point_id": "T07",
+        "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+        "phase": "守備",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1104s",
+        "hit_sec": 1116.3,
+        "comment_end_sec": 1121.9,
+        "clip_start_sec": 1104,
+        "clip_end_sec": 1127,
+        "clip_duration_sec": 23,
+        "clip_range_label": "18:24–18:47",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 12.5,
+        "matched_keywords": {
+          "primary": [
+            "ディフェンス内すっかりコントロール"
+          ],
+          "synonyms": [
+            "オフサイドですね"
+          ],
+          "context": [
+            "ディフェンス内",
+            "オフサイド",
+            "コントロール"
+          ],
+          "analyst_cues": [
+            "コントロール",
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "そして抜け出したネ色。オフサイドかな?オフサイドですね。この辺りの4番の本田賞を中心にディフェンス内すっかりコントロールしてますね。"
+      },
+      {
+        "point_id": "T07",
+        "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+        "phase": "守備",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1900s",
+        "hit_sec": 1911.7,
+        "comment_end_sec": 1916.8,
+        "clip_start_sec": 1900,
+        "clip_end_sec": 1922,
+        "clip_duration_sec": 22,
+        "clip_range_label": "31:40–32:02",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 93,
+        "raw_score": 9.3,
+        "matched_keywords": {
+          "primary": [
+            "最終ラインでラインと相手を見ながら"
+          ],
+          "synonyms": [],
+          "context": [
+            "最終ライン",
+            "コントロール"
+          ],
+          "analyst_cues": [
+            "見事",
+            "コントロール",
+            "対応"
+          ]
+        },
+        "commentary_excerpt": "1人でこう、ま、本当に個人戦術で守れてしまう部分があるんではい。その本田から今度は16番の松田へというところ。1対1の対応見事だけど、こう最終ラインでラインと相手を見ながらコントロールできてるもんね。うん。"
+      },
+      {
+        "point_id": "T07",
+        "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+        "phase": "守備",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=411s",
+        "hit_sec": 423.4,
+        "comment_end_sec": 427.9,
+        "clip_start_sec": 411,
+        "clip_end_sec": 433,
+        "clip_duration_sec": 22,
+        "clip_range_label": "06:51–07:13",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 85,
+        "raw_score": 7.3,
+        "matched_keywords": {
+          "primary": [
+            "エリアを少し引き上げ"
+          ],
+          "synonyms": [],
+          "context": [],
+          "analyst_cues": [
+            "重要",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "1本目跳ね返していく。大きくクリアをしました。相前半の5分を過ぎています。ま、繋ぎたいんでしょうけども、こういったとこで思い切ってクリアしてくっていう自分たちのこうエリアを少し引き上げるってことも重要ですからね。"
+      },
+      {
+        "point_id": "T07",
+        "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+        "phase": "守備",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=818s",
+        "hit_sec": 830.1,
+        "comment_end_sec": 835.5,
+        "clip_start_sec": 818,
+        "clip_end_sec": 840,
+        "clip_duration_sec": 22,
+        "clip_range_label": "13:38–14:00",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 85,
+        "raw_score": 6.5,
+        "matched_keywords": {
+          "primary": [
+            "ラインを上げ"
+          ],
+          "synonyms": [],
+          "context": [],
+          "analyst_cues": [
+            "しっかり"
+          ]
+        },
+        "commentary_excerpt": "戻れラインを上げろというふうな指示も出しています2連覇という気持ちもあるが今日は強い気持ちでとにかくレジスターここまではハードマークだったりこのレジスタらしさというのはしっかりと存分"
+      }
+    ],
+    "T08": [
+      {
+        "point_id": "T08",
+        "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+        "phase": "守備",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=862s",
+        "hit_sec": 874.5,
+        "comment_end_sec": 879.9,
+        "clip_start_sec": 862,
+        "clip_end_sec": 885,
+        "clip_duration_sec": 23,
+        "clip_range_label": "14:22–14:45",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.3,
+        "matched_keywords": {
+          "primary": [
+            "ディフェンスライン気にしながら"
+          ],
+          "synonyms": [],
+          "context": [
+            "ディフェンスライン",
+            "チャンス",
+            "対応",
+            "ディフェンス"
+          ],
+          "analyst_cues": [
+            "対応",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "さあ、チャンスを迎えるか。サガントスアンダー12。よく対応した本田神崎から左へ。今本田君ディフェンスライン気にしながらのディフェンスですからね。"
+      },
+      {
+        "point_id": "T08",
+        "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+        "phase": "守備",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=3167s",
+        "hit_sec": 3179.2,
+        "comment_end_sec": 3183.5,
+        "clip_start_sec": 3167,
+        "clip_end_sec": 3189,
+        "clip_duration_sec": 22,
+        "clip_range_label": "52:47–53:09",
+        "confidence_label": "中（★★☆）",
+        "confidence_pct": 84,
+        "raw_score": 8.9,
+        "matched_keywords": {
+          "primary": [],
+          "synonyms": [
+            "カバーに入って",
+            "カバー入ってきました"
+          ],
+          "context": [
+            "カバー",
+            "チャンス"
+          ],
+          "analyst_cues": [
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "に通してきます。うう。さボ田が抜けてくるか。いやあ、クリアをしました。これカバー入ってきました。そう。ええ。5番トップ下の位置に入っていた百竹がここにカバーに入っています。最後ですね。時間かないですね。もうラストチャンスになるか。残り"
+      },
+      {
+        "point_id": "T08",
+        "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+        "phase": "守備",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1765s",
+        "hit_sec": 1777.4,
+        "comment_end_sec": 1779.6,
+        "clip_start_sec": 1765,
+        "clip_end_sec": 1785,
+        "clip_duration_sec": 20,
+        "clip_range_label": "29:25–29:45",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 89,
+        "raw_score": 8.5,
+        "matched_keywords": {
+          "primary": [
+            "フリーでアロに持たせると"
+          ],
+          "synonyms": [],
+          "context": [
+            "フリー",
+            "チャンス"
+          ],
+          "analyst_cues": [
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "10番対決ですね。そこもね。さっきのパス見せられたら少しね行かないといけないですね。うん。フリーでアロに持たせるとすぐにチャンスに繋がってしまうという。"
+      },
+      {
+        "point_id": "T08",
+        "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+        "phase": "守備",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=262s",
+        "hit_sec": 273.9,
+        "comment_end_sec": 279.5,
+        "clip_start_sec": 262,
+        "clip_end_sec": 285,
+        "clip_duration_sec": 23,
+        "clip_range_label": "04:22–04:45",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 88,
+        "raw_score": 8.3,
+        "matched_keywords": {
+          "primary": [
+            "背後取ってきました"
+          ],
+          "synonyms": [],
+          "context": [
+            "背後"
+          ],
+          "analyst_cues": [
+            "ますよね",
+            "しっかり",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "背後取ってきましたからね。うん。にこうボールを持った時にこうしっかりと自分のボールをキープしながら少しスローダウンしてからスピードを上げる。そういった変化ありますよね。天気は晴れ。気温は1.7°、出度は26%となっています。"
+      }
+    ],
+    "T09": [
+      {
+        "point_id": "T09",
+        "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+        "phase": "攻守の切り替え",
+        "video_id": "Dpd0bICWadY",
+        "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+        "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=410s",
+        "hit_sec": 422.5,
+        "comment_end_sec": 427.9,
+        "clip_start_sec": 410,
+        "clip_end_sec": 433,
+        "clip_duration_sec": 23,
+        "clip_range_label": "06:50–07:13",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 11.5,
+        "matched_keywords": {
+          "primary": [
+            "思い切ってクリアしてくっていう自分たちのこうエリアを少し引き上げ"
+          ],
+          "synonyms": [
+            "大きくクリア"
+          ],
+          "context": [
+            "クリア",
+            "引き上げる"
+          ],
+          "analyst_cues": [
+            "重要",
+            "からね"
+          ]
+        },
+        "commentary_excerpt": "1本目跳ね返していく。大きくクリアをしました。相前半の5分を過ぎています。ま、繋ぎたいんでしょうけども、こういったとこで思い切ってクリアしてくっていう自分たちのこうエリアを少し引き上げるってことも重要ですからね。"
+      },
+      {
+        "point_id": "T09",
+        "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+        "phase": "攻守の切り替え",
+        "video_id": "9qT2fFRbp8Y",
+        "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+        "tournament": "第45回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+        "jump_url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y&t=1202s",
+        "hit_sec": 1213.8,
+        "comment_end_sec": 1218.2,
+        "clip_start_sec": 1202,
+        "clip_end_sec": 1223,
+        "clip_duration_sec": 21,
+        "clip_range_label": "20:02–20:23",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 10.5,
+        "matched_keywords": {
+          "primary": [
+            "ディフェンスへの切り替えの早さ"
+          ],
+          "synonyms": [
+            "戻ってくるのが早い"
+          ],
+          "context": [
+            "切り替え"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "ますよね"
+          ]
+        },
+        "commentary_excerpt": "が最高激辛ディフェンスへの切り替えの早さでやっぱり戻ってくるのが早いんだよこれ前回もずっと寝ず下の方にあるのかなっていうのは倍速何覚えてますよねそうした早すぎて鹿島の太刀の魂GBないですよねできればなんですけどね"
+      },
+      {
+        "point_id": "T09",
+        "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+        "phase": "攻守の切り替え",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1557s",
+        "hit_sec": 1568.8,
+        "comment_end_sec": 1577.4,
+        "clip_start_sec": 1557,
+        "clip_end_sec": 1582,
+        "clip_duration_sec": 25,
+        "clip_range_label": "25:57–26:22",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 93,
+        "raw_score": 9.3,
+        "matched_keywords": {
+          "primary": [
+            "クリアをしましたレジスターFCファーストクリーナーともねセカンドアクション"
+          ],
+          "synonyms": [],
+          "context": [
+            "クリア",
+            "セカンド"
+          ],
+          "analyst_cues": [
+            "対応",
+            "しっかり"
+          ]
+        },
+        "commentary_excerpt": "がしっかりと対応していきましょうただボールを拾った歌手は深谷カマスどうかなんとかクリアをしましたレジスターFCファーストクリーナーともねセカンドアクションにつれてますし"
+      },
+      {
+        "point_id": "T09",
+        "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+        "phase": "攻守の切り替え",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=530s",
+        "hit_sec": 541.8,
+        "comment_end_sec": 547.5,
+        "clip_start_sec": 530,
+        "clip_end_sec": 552,
+        "clip_duration_sec": 22,
+        "clip_range_label": "08:50–09:12",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 93,
+        "raw_score": 9.3,
+        "matched_keywords": {
+          "primary": [
+            "最前線からボールを取り"
+          ],
+          "synonyms": [],
+          "context": [
+            "前線",
+            "全員"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "意図的"
+          ]
+        },
+        "commentary_excerpt": "人で意図的に結構やってることが多しかもこう誰1人こうなんかとりバみたいな守備じゃないですよね。も取りに行きます。取りに行ってる糸が全員関係してるので最前線からボールを取りに行きました。"
+      }
+    ],
+    "T10": [
+      {
+        "point_id": "T10",
+        "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+        "phase": "個人技術",
+        "video_id": "6KClWe3WUQs",
+        "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+        "tournament": "第49回全日本U-12（2025年12月）",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+        "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=2602s",
+        "hit_sec": 2614.3,
+        "comment_end_sec": 2618.8,
+        "clip_start_sec": 2602,
+        "clip_end_sec": 2624,
+        "clip_duration_sec": 22,
+        "clip_range_label": "43:22–43:44",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 12.5,
+        "matched_keywords": {
+          "primary": [
+            "相手を見てプレイを変え"
+          ],
+          "synonyms": [
+            "自分で判断して"
+          ],
+          "context": [
+            "判断",
+            "ポジション",
+            "すごい"
+          ],
+          "analyst_cues": [
+            "と思います",
+            "すごい",
+            "判断",
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "そうですね。え、その止める蹴るっていうところもそうなんですけど、自分で判断してポジションを取り直したり、相手を見てプレイを変えれるっていうところがもう1人1人がもうこのでできてるので、そういうところはすごいなと思いますね。"
+      },
+      {
+        "point_id": "T10",
+        "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+        "phase": "個人技術",
+        "video_id": "1srti9TNhF4",
+        "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+        "tournament": "第46回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+        "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1882s",
+        "hit_sec": 1894.5,
+        "comment_end_sec": 1899.3,
+        "clip_start_sec": 1882,
+        "clip_end_sec": 1904,
+        "clip_duration_sec": 22,
+        "clip_range_label": "31:22–31:44",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 12.3,
+        "matched_keywords": {
+          "primary": [
+            "もらう前",
+            "全体見てます"
+          ],
+          "synonyms": [],
+          "context": [
+            "すごい"
+          ],
+          "analyst_cues": [
+            "ですよね",
+            "すごい",
+            "ですね",
+            "んですよね"
+          ]
+        },
+        "commentary_excerpt": "かけた戦いです12番の変わって入った沼田すごいですねあのボールもらう前ずっとチラチラ見てるんですよね全体見てますねずっと見てますね"
+      },
+      {
+        "point_id": "T10",
+        "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+        "phase": "個人技術",
+        "video_id": "9qT2fFRbp8Y",
+        "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+        "tournament": "第45回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+        "jump_url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y&t=2324s",
+        "hit_sec": 2335.6,
+        "comment_end_sec": 2339.8,
+        "clip_start_sec": 2324,
+        "clip_end_sec": 2345,
+        "clip_duration_sec": 21,
+        "clip_range_label": "38:44–39:05",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 98,
+        "raw_score": 11.5,
+        "matched_keywords": {
+          "primary": [
+            "周りを見渡して"
+          ],
+          "synonyms": [
+            "頭の展開の速さ"
+          ],
+          "context": [
+            "トラップ",
+            "すごい"
+          ],
+          "analyst_cues": [
+            "と思います",
+            "すごい"
+          ]
+        },
+        "commentary_excerpt": "…ですが個別で相談すれば仕方ないのでどうやさんいかがでしたかびっくりしたなんか僕だったトラップで精一杯だと思うんですけどやっぱ周りを見渡して姑に切り替える頭の展開の速さがすごいなと思います奪ったのはかしましかしここは球際強くまだ痛いそれは"
+      },
+      {
+        "point_id": "T10",
+        "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+        "phase": "個人技術",
+        "video_id": "9qT2fFRbp8Y",
+        "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+        "tournament": "第45回全日本U-12",
+        "format": "full",
+        "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+        "jump_url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y&t=1662s",
+        "hit_sec": 1674.5,
+        "comment_end_sec": 1678.8,
+        "clip_start_sec": 1662,
+        "clip_end_sec": 1684,
+        "clip_duration_sec": 22,
+        "clip_range_label": "27:42–28:04",
+        "confidence_label": "高（★★★）",
+        "confidence_pct": 94,
+        "raw_score": 9.5,
+        "matched_keywords": {
+          "primary": [
+            "周りを見て状況確認"
+          ],
+          "synonyms": [
+            "状況確認"
+          ],
+          "context": [],
+          "analyst_cues": [
+            "ますよね",
+            "ですね"
+          ]
+        },
+        "commentary_excerpt": "どちらが小笠原満男さんを父に持つ小笠原ひろ球団のキャプテン岡田さん父親譲りの子のキック精度が持ち味ですね今何かもね周りを見て状況確認見たらちょっと似てますよね"
+      }
+    ]
+  },
+  "all_clips": [
+    {
+      "point_id": "T01",
+      "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+      "phase": "攻撃",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1361s",
+      "hit_sec": 1372.7,
+      "comment_end_sec": 1376.5,
+      "clip_start_sec": 1361,
+      "clip_end_sec": 1382,
+      "clip_duration_sec": 21,
+      "clip_range_label": "22:41–23:02",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 12.5,
+      "matched_keywords": {
+        "primary": [
+          "逆サイドの展開"
+        ],
+        "synonyms": [
+          "逆サイド"
+        ],
+        "context": [
+          "空いてる",
+          "スペース",
+          "展開"
+        ],
+        "analyst_cues": [
+          "と思います",
+          "考え方"
+        ]
+      },
+      "commentary_excerpt": "ました全体的にやっぱレジスタボールサイドによるのでそこでキープした後逆サイドの展開っていうところ狙った方がスペースが空いてるっていう考え方だと思いますけど"
+    },
+    {
+      "point_id": "T01",
+      "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1187s",
+      "hit_sec": 1199.4,
+      "comment_end_sec": 1204.3,
+      "clip_start_sec": 1187,
+      "clip_end_sec": 1209,
+      "clip_duration_sec": 22,
+      "clip_range_label": "19:47–20:09",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 11.9,
+      "matched_keywords": {
+        "primary": [
+          "逆サイドへ展開"
+        ],
+        "synonyms": [
+          "逆サイド",
+          "開けさせる"
+        ],
+        "context": [
+          "展開"
+        ],
+        "analyst_cues": [
+          "ますよね"
+        ]
+      },
+      "commentary_excerpt": "10番が足です。自分が出てくることによって相手も来るのでわざと開けさせるような寄り方してますよね。なるほど。そこまで考えてた。左サイドから足中に入ってきて逆サイドへ展開。"
+    },
+    {
+      "point_id": "T01",
+      "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+      "phase": "攻撃",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1502s",
+      "hit_sec": 1513.7,
+      "comment_end_sec": 1519.6,
+      "clip_start_sec": 1502,
+      "clip_end_sec": 1525,
+      "clip_duration_sec": 23,
+      "clip_range_label": "25:02–25:25",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 11.5,
+      "matched_keywords": {
+        "primary": [
+          "逆サイド展開"
+        ],
+        "synonyms": [
+          "逆サイド"
+        ],
+        "context": [
+          "スペース",
+          "展開"
+        ],
+        "analyst_cues": [
+          "冷静",
+          "しっかり"
+        ]
+      },
+      "commentary_excerpt": "清川冷静にしっかりとボールを持ち直します柏レイソルU12岡本縦にスペースがありますここをどう使うか運んでいく中逆サイド展開この辺り"
+    },
+    {
+      "point_id": "T01",
+      "point_name": "サイドチェンジ（相手を引き寄せて逆サイドへ展開）",
+      "phase": "攻撃",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1656s",
+      "hit_sec": 1668.1,
+      "comment_end_sec": 1671.2,
+      "clip_start_sec": 1656,
+      "clip_end_sec": 1676,
+      "clip_duration_sec": 20,
+      "clip_range_label": "27:36–27:56",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.9,
+      "matched_keywords": {
+        "primary": [
+          "逆サイド展開"
+        ],
+        "synonyms": [
+          "逆サイド",
+          "展開します"
+        ],
+        "context": [
+          "スペース",
+          "展開"
+        ],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "抑えています高橋ここも縦にスペースがある14番の深谷とのコンビネーションはどうか深谷さあ逆サイド展開します"
+    },
+    {
+      "point_id": "T02",
+      "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=3114s",
+      "hit_sec": 3126.1,
+      "comment_end_sec": 3131.1,
+      "clip_start_sec": 3114,
+      "clip_end_sec": 3136,
+      "clip_duration_sec": 22,
+      "clip_range_label": "51:54–52:16",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 96,
+      "raw_score": 9.9,
+      "matched_keywords": {
+        "primary": [
+          "トラップの"
+        ],
+        "synonyms": [
+          "トラップ",
+          "引き込み方"
+        ],
+        "context": [
+          "足元"
+        ],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "この時間になっても全く足元ミスがありません。裏に抜け出せるかオフサイドか。竹引き込み方ね。トラップのね。"
+    },
+    {
+      "point_id": "T02",
+      "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=473s",
+      "hit_sec": 485.0,
+      "comment_end_sec": 489.2,
+      "clip_start_sec": 473,
+      "clip_end_sec": 494,
+      "clip_duration_sec": 21,
+      "clip_range_label": "07:53–08:14",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 95,
+      "raw_score": 9.7,
+      "matched_keywords": {
+        "primary": [],
+        "synonyms": [
+          "トラップ",
+          "タッチが伸び"
+        ],
+        "context": [
+          "プレッシャー",
+          "奪われる"
+        ],
+        "analyst_cues": [
+          "ますよね",
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "…シャーも早く感じる中でその中で技術ってかなり必要になってくるんではないでしょうか。ですね。あの、ピッチも少し狭いので、ええ、こう、少しこうトラップだったり、え、タッチが伸びてしまうとすぐ奪われるんですけど、その調整がもうできてますよね。"
+    },
+    {
+      "point_id": "T02",
+      "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+      "phase": "攻撃",
+      "video_id": "9DfVVZ1zNrs",
+      "match_name": "第48回 決勝（ハイライト）バディーSC vs 東京ヴェルディジュニア",
+      "tournament": "第48回全日本U-12",
+      "format": "highlight",
+      "url": "https://www.youtube.com/watch?v=9DfVVZ1zNrs",
+      "jump_url": "https://www.youtube.com/watch?v=9DfVVZ1zNrs&t=58s",
+      "hit_sec": 70.4,
+      "comment_end_sec": 77.3,
+      "clip_start_sec": 58,
+      "clip_end_sec": 82,
+      "clip_duration_sec": 24,
+      "clip_range_label": "00:58–01:22",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 85,
+      "raw_score": 6.8,
+      "matched_keywords": {
+        "primary": [
+          "入れ替わった"
+        ],
+        "synonyms": [],
+        "context": [],
+        "analyst_cues": [
+          "ですよね",
+          "見事"
+        ]
+      },
+      "commentary_excerpt": "入れお入れ替わった14番の部シュートまで行くう部が1人でシュートまで行きましたった状態でも見事なターン決めましたねはいこのチャンスを逃さないとこですよねうん"
+    },
+    {
+      "point_id": "T02",
+      "point_name": "プレス回避①：全速力の寄せをファーストタッチでかわす",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1314s",
+      "hit_sec": 1326.0,
+      "comment_end_sec": 1331.4,
+      "clip_start_sec": 1314,
+      "clip_end_sec": 1336,
+      "clip_duration_sec": 22,
+      "clip_range_label": "21:54–22:16",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 85,
+      "raw_score": 6.5,
+      "matched_keywords": {
+        "primary": [
+          "ファーストタッチ"
+        ],
+        "synonyms": [],
+        "context": [],
+        "analyst_cues": [
+          "対応"
+        ]
+      },
+      "commentary_excerpt": "番の湯がよく対応しました。もう後ろこう行かれてるんですけど足伸ばしましたね。2番の湯体勢です。対人能力が高いディフェンダーけ出した。久のファーストタッチ。"
+    },
+    {
+      "point_id": "T03",
+      "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+      "phase": "攻撃",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=1089s",
+      "hit_sec": 1100.6,
+      "comment_end_sec": 1101.8,
+      "clip_start_sec": 1089,
+      "clip_end_sec": 1107,
+      "clip_duration_sec": 18,
+      "clip_range_label": "18:09–18:27",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 14.7,
+      "matched_keywords": {
+        "primary": [
+          "カットインから"
+        ],
+        "synonyms": [
+          "カットイン",
+          "持ち方うまい"
+        ],
+        "context": [
+          "サイド",
+          "中央",
+          "ドリブル",
+          "突破"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "うまい"
+        ]
+      },
+      "commentary_excerpt": "11番のや中央には2人ファーサイド1枚フリーになっているやのシュートカットインからのシュートでした。いや君の持ち方うまいですよね。仕掛けのドリブル入れながらスピードアップして突破がってシュートまで持っていく形ですよね。"
+    },
+    {
+      "point_id": "T03",
+      "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+      "phase": "攻撃",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=752s",
+      "hit_sec": 763.8,
+      "comment_end_sec": 768.9,
+      "clip_start_sec": 752,
+      "clip_end_sec": 774,
+      "clip_duration_sec": 22,
+      "clip_range_label": "12:32–12:54",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 95,
+      "raw_score": 9.7,
+      "matched_keywords": {
+        "primary": [
+          "中にカットイン"
+        ],
+        "synonyms": [
+          "カットイン"
+        ],
+        "context": [
+          "サイド",
+          "中央",
+          "突破"
+        ],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "レンがボールを拾うさあ先ほど高橋の突破からチャンスが生まれた中にカットインしていきます6番の佐藤司から右サイドA13番の中根からクロス中央渡辺かどうか"
+    },
+    {
+      "point_id": "T03",
+      "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+      "phase": "攻撃",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1281s",
+      "hit_sec": 1293.5,
+      "comment_end_sec": 1296.1,
+      "clip_start_sec": 1281,
+      "clip_end_sec": 1301,
+      "clip_duration_sec": 20,
+      "clip_range_label": "21:21–21:41",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 84,
+      "raw_score": 7.7,
+      "matched_keywords": {
+        "primary": [
+          "中にカットイン"
+        ],
+        "synonyms": [
+          "カットイン"
+        ],
+        "context": [
+          "サイド"
+        ],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "後半に入っていますさあ10番の稲田にボールが入る左サイド展開始まりする再度高い血を取ります今の高橋中にカットイン右足クロスカーどうか"
+    },
+    {
+      "point_id": "T03",
+      "point_name": "プレス回避②：縦を切られたら中へ持ち出す",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=2946s",
+      "hit_sec": 2957.9,
+      "comment_end_sec": 2963.1,
+      "clip_start_sec": 2946,
+      "clip_end_sec": 2968,
+      "clip_duration_sec": 22,
+      "clip_range_label": "49:06–49:28",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 85,
+      "raw_score": 7.3,
+      "matched_keywords": {
+        "primary": [
+          "内側に持ち出"
+        ],
+        "synonyms": [],
+        "context": [],
+        "analyst_cues": [
+          "うまい",
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "うまい。さあ、抜ける。が抜けるがゴールキーパー飛び出しています。はい。で、内側に持ち出した。そうですね。"
+    },
+    {
+      "point_id": "T04",
+      "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+      "phase": "攻撃",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=576s",
+      "hit_sec": 587.9,
+      "comment_end_sec": 592.4,
+      "clip_start_sec": 576,
+      "clip_end_sec": 597,
+      "clip_duration_sec": 21,
+      "clip_range_label": "09:36–09:57",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 11.5,
+      "matched_keywords": {
+        "primary": [
+          "縦入れてワツ"
+        ],
+        "synonyms": [
+          "3人絡み"
+        ],
+        "context": [
+          "サイド",
+          "突破"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "んですよね",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "トリアネロ町田先生です。いつの間にかのポジション取ってるんですよね。もっと低い位置にいるんですけどもサイドにボールが入ってからのこの中央突破ですよね。この後縦入れてワツ3人絡みですからね。"
+    },
+    {
+      "point_id": "T04",
+      "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+      "phase": "攻撃",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1522s",
+      "hit_sec": 1533.8,
+      "comment_end_sec": 1538.9,
+      "clip_start_sec": 1522,
+      "clip_end_sec": 1544,
+      "clip_duration_sec": 22,
+      "clip_range_label": "25:22–25:44",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.5,
+      "matched_keywords": {
+        "primary": [
+          "ワンツー"
+        ],
+        "synonyms": [
+          "コンビネーション"
+        ],
+        "context": [
+          "サイド"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "すごい"
+        ]
+      },
+      "commentary_excerpt": "結構ワンツーが多かったイメージなのでサイドからこうワンツーを増やしていくのすごいいいのかなと思ったんですけどそのあたりのコンビネーションも含めてこのサイドの高橋くんと右の岡本君ですよね"
+    },
+    {
+      "point_id": "T04",
+      "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+      "phase": "攻撃",
+      "video_id": "uclej78Doos",
+      "match_name": "第49回 準決勝（ハイライト）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "highlight",
+      "url": "https://www.youtube.com/watch?v=uclej78Doos",
+      "jump_url": "https://www.youtube.com/watch?v=uclej78Doos&t=188s",
+      "hit_sec": 200.0,
+      "comment_end_sec": 210.1,
+      "clip_start_sec": 188,
+      "clip_end_sec": 215,
+      "clip_duration_sec": 27,
+      "clip_range_label": "03:08–03:35",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.2,
+      "matched_keywords": {
+        "primary": [
+          "ダイレクトで裏"
+        ],
+        "synonyms": [
+          "3人絡み"
+        ],
+        "context": [
+          "裏",
+          "ダイレクト"
+        ],
+        "analyst_cues": [
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "3人絡みですからね。先制はFCトリアネードロ町田ダイレクトで裏え。"
+    },
+    {
+      "point_id": "T04",
+      "point_name": "プレス回避③：中を切られたらワンツーで縦の裏へ抜ける",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1592s",
+      "hit_sec": 1604.2,
+      "comment_end_sec": 1609.3,
+      "clip_start_sec": 1592,
+      "clip_end_sec": 1614,
+      "clip_duration_sec": 22,
+      "clip_range_label": "26:32–26:54",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 84,
+      "raw_score": 7.5,
+      "matched_keywords": {
+        "primary": [],
+        "synonyms": [
+          "当てて"
+        ],
+        "context": [
+          "崩す",
+          "狭いエリア"
+        ],
+        "analyst_cues": [
+          "コントロール",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "それだけ受信があるってことですからね。広川監督もこだわってきて、その狭いエリアを崩すっていうのを選手たちが実現しています。丁寧コントロールが本当にうん。ここも松田に当てて"
+    },
+    {
+      "point_id": "T05",
+      "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+      "phase": "攻撃",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=1145s",
+      "hit_sec": 1156.9,
+      "comment_end_sec": 1161.4,
+      "clip_start_sec": 1145,
+      "clip_end_sec": 1166,
+      "clip_duration_sec": 21,
+      "clip_range_label": "19:05–19:26",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 19.7,
+      "matched_keywords": {
+        "primary": [
+          "間に顔を出",
+          "ラインの間",
+          "フェンスラインの間"
+        ],
+        "synonyms": [
+          "空いている選手を作",
+          "いい距離感"
+        ],
+        "context": [],
+        "analyst_cues": [
+          "ますよね",
+          "いい距離感"
+        ]
+      },
+      "commentary_excerpt": "いい距離感で持ちつ空いている選手を作っていくことができるかサガンタス10番の足は現在この位置フェンスラインの間に顔を出しています。うん。ちょっと前出てくとやっぱり少がいるのでもあの受けづらくなるっていうとこで警戒してますよね。"
+    },
+    {
+      "point_id": "T05",
+      "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1596s",
+      "hit_sec": 1607.6,
+      "comment_end_sec": 1611.3,
+      "clip_start_sec": 1596,
+      "clip_end_sec": 1616,
+      "clip_duration_sec": 20,
+      "clip_range_label": "26:36–26:56",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 84,
+      "raw_score": 8.7,
+      "matched_keywords": {
+        "primary": [
+          "2人で挟んで"
+        ],
+        "synonyms": [
+          "挟んで"
+        ],
+        "context": [
+          "2人",
+          "追い込まれ"
+        ],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "うん。ここも松田に当てて追い込まれる。さあ、2人で挟んでボールを取り返しました。サガンタスアンダー"
+    },
+    {
+      "point_id": "T05",
+      "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+      "phase": "攻撃",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=719s",
+      "hit_sec": 731.1,
+      "comment_end_sec": 734.1,
+      "clip_start_sec": 719,
+      "clip_end_sec": 739,
+      "clip_duration_sec": 20,
+      "clip_range_label": "11:59–12:19",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 84,
+      "raw_score": 8.7,
+      "matched_keywords": {
+        "primary": [
+          "2枚かわせ"
+        ],
+        "synonyms": [
+          "ダイレクトパス"
+        ],
+        "context": [
+          "ダイレクト",
+          "パス"
+        ],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "番の安倍。うん。取り返しました。サガントスU12枚かわせ5番の百崎から右へ。ダイレクトパス。"
+    },
+    {
+      "point_id": "T05",
+      "point_name": "プレス回避④：2人に挟まれたら「間」の味方へワンタッチ",
+      "phase": "攻撃",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=1882s",
+      "hit_sec": 1893.7,
+      "comment_end_sec": 1899.6,
+      "clip_start_sec": 1882,
+      "clip_end_sec": 1905,
+      "clip_duration_sec": 23,
+      "clip_range_label": "31:22–31:45",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 84,
+      "raw_score": 7.5,
+      "matched_keywords": {
+        "primary": [],
+        "synonyms": [
+          "ダイレクトパス"
+        ],
+        "context": [
+          "ダイレクト",
+          "パス"
+        ],
+        "analyst_cues": [
+          "素晴らしい",
+          "ですね",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "そうですね。そこでしトアネロの10番のシジ司君のポジションを少し高い位置にしながらっていうところの得点ですからね。このシーン11番の森岡も素晴らしいダイレクトパスでしたね。"
+    },
+    {
+      "point_id": "T06",
+      "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1492s",
+      "hit_sec": 1504.3,
+      "comment_end_sec": 1511.9,
+      "clip_start_sec": 1492,
+      "clip_end_sec": 1517,
+      "clip_duration_sec": 25,
+      "clip_range_label": "24:52–25:17",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.7,
+      "matched_keywords": {
+        "primary": [
+          "ゆっくりとボールを後ろから繋"
+        ],
+        "synonyms": [
+          "後ろから繋"
+        ],
+        "context": [
+          "キーパー",
+          "強弱"
+        ],
+        "analyst_cues": [
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "ゆっくりとボールを後ろから繋いでいきます。この辺の強弱を持てますからね、サガントスは。そしてここで一気に詰めて右サイドを突破。中央には2枚入っているよ。ゴールキーパーキャッチしました。"
+    },
+    {
+      "point_id": "T06",
+      "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+      "phase": "攻撃",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=685s",
+      "hit_sec": 696.7,
+      "comment_end_sec": 704.4,
+      "clip_start_sec": 685,
+      "clip_end_sec": 709,
+      "clip_duration_sec": 24,
+      "clip_range_label": "11:25–11:49",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.5,
+      "matched_keywords": {
+        "primary": [
+          "やり直し組み立て"
+        ],
+        "synonyms": [
+          "やり直し"
+        ],
+        "context": [
+          "広げます"
+        ],
+        "analyst_cues": [
+          "意識",
+          "ですね",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "やり直し組み立てですね。広げます。シュート。緑シュート。このセカンドも拾えますからね。お互いですね。意識高いですね。ミドルシュートは5番の福龍。昨日まではセンターフォワードに入っていた選手が、今日はセンターバック。あっという間にゴール前…"
+    },
+    {
+      "point_id": "T06",
+      "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1599s",
+      "hit_sec": 1611.3,
+      "comment_end_sec": 1622.6,
+      "clip_start_sec": 1599,
+      "clip_end_sec": 1628,
+      "clip_duration_sec": 29,
+      "clip_range_label": "26:39–27:08",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 80,
+      "raw_score": 6.7,
+      "matched_keywords": {
+        "primary": [
+          "後ろから作り直"
+        ],
+        "synonyms": [
+          "作り直し"
+        ],
+        "context": [],
+        "analyst_cues": []
+      },
+      "commentary_excerpt": "追い込まれる。さあ、2人で挟んでボールを取り返しました。サガンタスアンダー12。しかしキープすることはできません。後ろから作り直していきます。"
+    },
+    {
+      "point_id": "T06",
+      "point_name": "プレス回避⑤：全部ふさがれたらGK経由で逆サイドへ展開",
+      "phase": "攻撃",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=936s",
+      "hit_sec": 948.0,
+      "comment_end_sec": 952.4,
+      "clip_start_sec": 936,
+      "clip_end_sec": 957,
+      "clip_duration_sec": 21,
+      "clip_range_label": "15:36–15:57",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 79,
+      "raw_score": 6.5,
+      "matched_keywords": {
+        "primary": [],
+        "synonyms": [
+          "組み立てる場所を"
+        ],
+        "context": [
+          "最終ライン"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "ポイント",
+          "判断"
+        ]
+      },
+      "commentary_excerpt": "組み立てる場所をやっぱ最終ラインにしたいんでしょうね。最初からこう相手の嫌なところにいるんじゃなくて後からみたいな。そうですよね。後ろからそれをしかも多分自分で判断できるっていうところがポイントですよね。うん。前半ここまでまだスコア動い…"
+    },
+    {
+      "point_id": "T07",
+      "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+      "phase": "守備",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1104s",
+      "hit_sec": 1116.3,
+      "comment_end_sec": 1121.9,
+      "clip_start_sec": 1104,
+      "clip_end_sec": 1127,
+      "clip_duration_sec": 23,
+      "clip_range_label": "18:24–18:47",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 12.5,
+      "matched_keywords": {
+        "primary": [
+          "ディフェンス内すっかりコントロール"
+        ],
+        "synonyms": [
+          "オフサイドですね"
+        ],
+        "context": [
+          "ディフェンス内",
+          "オフサイド",
+          "コントロール"
+        ],
+        "analyst_cues": [
+          "コントロール",
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "そして抜け出したネ色。オフサイドかな?オフサイドですね。この辺りの4番の本田賞を中心にディフェンス内すっかりコントロールしてますね。"
+    },
+    {
+      "point_id": "T07",
+      "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+      "phase": "守備",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1900s",
+      "hit_sec": 1911.7,
+      "comment_end_sec": 1916.8,
+      "clip_start_sec": 1900,
+      "clip_end_sec": 1922,
+      "clip_duration_sec": 22,
+      "clip_range_label": "31:40–32:02",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 93,
+      "raw_score": 9.3,
+      "matched_keywords": {
+        "primary": [
+          "最終ラインでラインと相手を見ながら"
+        ],
+        "synonyms": [],
+        "context": [
+          "最終ライン",
+          "コントロール"
+        ],
+        "analyst_cues": [
+          "見事",
+          "コントロール",
+          "対応"
+        ]
+      },
+      "commentary_excerpt": "1人でこう、ま、本当に個人戦術で守れてしまう部分があるんではい。その本田から今度は16番の松田へというところ。1対1の対応見事だけど、こう最終ラインでラインと相手を見ながらコントロールできてるもんね。うん。"
+    },
+    {
+      "point_id": "T07",
+      "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+      "phase": "守備",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=411s",
+      "hit_sec": 423.4,
+      "comment_end_sec": 427.9,
+      "clip_start_sec": 411,
+      "clip_end_sec": 433,
+      "clip_duration_sec": 22,
+      "clip_range_label": "06:51–07:13",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 85,
+      "raw_score": 7.3,
+      "matched_keywords": {
+        "primary": [
+          "エリアを少し引き上げ"
+        ],
+        "synonyms": [],
+        "context": [],
+        "analyst_cues": [
+          "重要",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "1本目跳ね返していく。大きくクリアをしました。相前半の5分を過ぎています。ま、繋ぎたいんでしょうけども、こういったとこで思い切ってクリアしてくっていう自分たちのこうエリアを少し引き上げるってことも重要ですからね。"
+    },
+    {
+      "point_id": "T07",
+      "point_name": "守備ラインの押し上げ（寄せがある・相手が前を向けない時）",
+      "phase": "守備",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=818s",
+      "hit_sec": 830.1,
+      "comment_end_sec": 835.5,
+      "clip_start_sec": 818,
+      "clip_end_sec": 840,
+      "clip_duration_sec": 22,
+      "clip_range_label": "13:38–14:00",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 85,
+      "raw_score": 6.5,
+      "matched_keywords": {
+        "primary": [
+          "ラインを上げ"
+        ],
+        "synonyms": [],
+        "context": [],
+        "analyst_cues": [
+          "しっかり"
+        ]
+      },
+      "commentary_excerpt": "戻れラインを上げろというふうな指示も出しています2連覇という気持ちもあるが今日は強い気持ちでとにかくレジスターここまではハードマークだったりこのレジスタらしさというのはしっかりと存分"
+    },
+    {
+      "point_id": "T08",
+      "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+      "phase": "守備",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=862s",
+      "hit_sec": 874.5,
+      "comment_end_sec": 879.9,
+      "clip_start_sec": 862,
+      "clip_end_sec": 885,
+      "clip_duration_sec": 23,
+      "clip_range_label": "14:22–14:45",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.3,
+      "matched_keywords": {
+        "primary": [
+          "ディフェンスライン気にしながら"
+        ],
+        "synonyms": [],
+        "context": [
+          "ディフェンスライン",
+          "チャンス",
+          "対応",
+          "ディフェンス"
+        ],
+        "analyst_cues": [
+          "対応",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "さあ、チャンスを迎えるか。サガントスアンダー12。よく対応した本田神崎から左へ。今本田君ディフェンスライン気にしながらのディフェンスですからね。"
+    },
+    {
+      "point_id": "T08",
+      "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+      "phase": "守備",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=3167s",
+      "hit_sec": 3179.2,
+      "comment_end_sec": 3183.5,
+      "clip_start_sec": 3167,
+      "clip_end_sec": 3189,
+      "clip_duration_sec": 22,
+      "clip_range_label": "52:47–53:09",
+      "confidence_label": "中（★★☆）",
+      "confidence_pct": 84,
+      "raw_score": 8.9,
+      "matched_keywords": {
+        "primary": [],
+        "synonyms": [
+          "カバーに入って",
+          "カバー入ってきました"
+        ],
+        "context": [
+          "カバー",
+          "チャンス"
+        ],
+        "analyst_cues": [
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "に通してきます。うう。さボ田が抜けてくるか。いやあ、クリアをしました。これカバー入ってきました。そう。ええ。5番トップ下の位置に入っていた百竹がここにカバーに入っています。最後ですね。時間かないですね。もうラストチャンスになるか。残り"
+    },
+    {
+      "point_id": "T08",
+      "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+      "phase": "守備",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=1765s",
+      "hit_sec": 1777.4,
+      "comment_end_sec": 1779.6,
+      "clip_start_sec": 1765,
+      "clip_end_sec": 1785,
+      "clip_duration_sec": 20,
+      "clip_range_label": "29:25–29:45",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 89,
+      "raw_score": 8.5,
+      "matched_keywords": {
+        "primary": [
+          "フリーでアロに持たせると"
+        ],
+        "synonyms": [],
+        "context": [
+          "フリー",
+          "チャンス"
+        ],
+        "analyst_cues": [
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "10番対決ですね。そこもね。さっきのパス見せられたら少しね行かないといけないですね。うん。フリーでアロに持たせるとすぐにチャンスに繋がってしまうという。"
+    },
+    {
+      "point_id": "T08",
+      "point_name": "守備ラインのステイ・撤退（寄せがない・フリーで前を向かれた時）",
+      "phase": "守備",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=262s",
+      "hit_sec": 273.9,
+      "comment_end_sec": 279.5,
+      "clip_start_sec": 262,
+      "clip_end_sec": 285,
+      "clip_duration_sec": 23,
+      "clip_range_label": "04:22–04:45",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 88,
+      "raw_score": 8.3,
+      "matched_keywords": {
+        "primary": [
+          "背後取ってきました"
+        ],
+        "synonyms": [],
+        "context": [
+          "背後"
+        ],
+        "analyst_cues": [
+          "ますよね",
+          "しっかり",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "背後取ってきましたからね。うん。にこうボールを持った時にこうしっかりと自分のボールをキープしながら少しスローダウンしてからスピードを上げる。そういった変化ありますよね。天気は晴れ。気温は1.7°、出度は26%となっています。"
+    },
+    {
+      "point_id": "T09",
+      "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+      "phase": "攻守の切り替え",
+      "video_id": "Dpd0bICWadY",
+      "match_name": "第49回 準決勝（フルマッチ）FCトリアネーロ町田 vs サガン鳥栖",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=Dpd0bICWadY",
+      "jump_url": "https://www.youtube.com/watch?v=Dpd0bICWadY&t=410s",
+      "hit_sec": 422.5,
+      "comment_end_sec": 427.9,
+      "clip_start_sec": 410,
+      "clip_end_sec": 433,
+      "clip_duration_sec": 23,
+      "clip_range_label": "06:50–07:13",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 11.5,
+      "matched_keywords": {
+        "primary": [
+          "思い切ってクリアしてくっていう自分たちのこうエリアを少し引き上げ"
+        ],
+        "synonyms": [
+          "大きくクリア"
+        ],
+        "context": [
+          "クリア",
+          "引き上げる"
+        ],
+        "analyst_cues": [
+          "重要",
+          "からね"
+        ]
+      },
+      "commentary_excerpt": "1本目跳ね返していく。大きくクリアをしました。相前半の5分を過ぎています。ま、繋ぎたいんでしょうけども、こういったとこで思い切ってクリアしてくっていう自分たちのこうエリアを少し引き上げるってことも重要ですからね。"
+    },
+    {
+      "point_id": "T09",
+      "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+      "phase": "攻守の切り替え",
+      "video_id": "9qT2fFRbp8Y",
+      "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+      "tournament": "第45回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+      "jump_url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y&t=1202s",
+      "hit_sec": 1213.8,
+      "comment_end_sec": 1218.2,
+      "clip_start_sec": 1202,
+      "clip_end_sec": 1223,
+      "clip_duration_sec": 21,
+      "clip_range_label": "20:02–20:23",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 10.5,
+      "matched_keywords": {
+        "primary": [
+          "ディフェンスへの切り替えの早さ"
+        ],
+        "synonyms": [
+          "戻ってくるのが早い"
+        ],
+        "context": [
+          "切り替え"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "ますよね"
+        ]
+      },
+      "commentary_excerpt": "が最高激辛ディフェンスへの切り替えの早さでやっぱり戻ってくるのが早いんだよこれ前回もずっと寝ず下の方にあるのかなっていうのは倍速何覚えてますよねそうした早すぎて鹿島の太刀の魂GBないですよねできればなんですけどね"
+    },
+    {
+      "point_id": "T09",
+      "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+      "phase": "攻守の切り替え",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1557s",
+      "hit_sec": 1568.8,
+      "comment_end_sec": 1577.4,
+      "clip_start_sec": 1557,
+      "clip_end_sec": 1582,
+      "clip_duration_sec": 25,
+      "clip_range_label": "25:57–26:22",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 93,
+      "raw_score": 9.3,
+      "matched_keywords": {
+        "primary": [
+          "クリアをしましたレジスターFCファーストクリーナーともねセカンドアクション"
+        ],
+        "synonyms": [],
+        "context": [
+          "クリア",
+          "セカンド"
+        ],
+        "analyst_cues": [
+          "対応",
+          "しっかり"
+        ]
+      },
+      "commentary_excerpt": "がしっかりと対応していきましょうただボールを拾った歌手は深谷カマスどうかなんとかクリアをしましたレジスターFCファーストクリーナーともねセカンドアクションにつれてますし"
+    },
+    {
+      "point_id": "T09",
+      "point_name": "クリア直後の全員押し上げとFWの即時プレス",
+      "phase": "攻守の切り替え",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=530s",
+      "hit_sec": 541.8,
+      "comment_end_sec": 547.5,
+      "clip_start_sec": 530,
+      "clip_end_sec": 552,
+      "clip_duration_sec": 22,
+      "clip_range_label": "08:50–09:12",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 93,
+      "raw_score": 9.3,
+      "matched_keywords": {
+        "primary": [
+          "最前線からボールを取り"
+        ],
+        "synonyms": [],
+        "context": [
+          "前線",
+          "全員"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "意図的"
+        ]
+      },
+      "commentary_excerpt": "人で意図的に結構やってることが多しかもこう誰1人こうなんかとりバみたいな守備じゃないですよね。も取りに行きます。取りに行ってる糸が全員関係してるので最前線からボールを取りに行きました。"
+    },
+    {
+      "point_id": "T10",
+      "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+      "phase": "個人技術",
+      "video_id": "6KClWe3WUQs",
+      "match_name": "第49回 決勝（フルマッチ）サガン鳥栖 vs ソレッソ熊本",
+      "tournament": "第49回全日本U-12（2025年12月）",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=6KClWe3WUQs",
+      "jump_url": "https://www.youtube.com/watch?v=6KClWe3WUQs&t=2602s",
+      "hit_sec": 2614.3,
+      "comment_end_sec": 2618.8,
+      "clip_start_sec": 2602,
+      "clip_end_sec": 2624,
+      "clip_duration_sec": 22,
+      "clip_range_label": "43:22–43:44",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 12.5,
+      "matched_keywords": {
+        "primary": [
+          "相手を見てプレイを変え"
+        ],
+        "synonyms": [
+          "自分で判断して"
+        ],
+        "context": [
+          "判断",
+          "ポジション",
+          "すごい"
+        ],
+        "analyst_cues": [
+          "と思います",
+          "すごい",
+          "判断",
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "そうですね。え、その止める蹴るっていうところもそうなんですけど、自分で判断してポジションを取り直したり、相手を見てプレイを変えれるっていうところがもう1人1人がもうこのでできてるので、そういうところはすごいなと思いますね。"
+    },
+    {
+      "point_id": "T10",
+      "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+      "phase": "個人技術",
+      "video_id": "1srti9TNhF4",
+      "match_name": "第46回 決勝（フルマッチ）柏レイソル vs レジスタFC",
+      "tournament": "第46回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=1srti9TNhF4",
+      "jump_url": "https://www.youtube.com/watch?v=1srti9TNhF4&t=1882s",
+      "hit_sec": 1894.5,
+      "comment_end_sec": 1899.3,
+      "clip_start_sec": 1882,
+      "clip_end_sec": 1904,
+      "clip_duration_sec": 22,
+      "clip_range_label": "31:22–31:44",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 12.3,
+      "matched_keywords": {
+        "primary": [
+          "もらう前",
+          "全体見てます"
+        ],
+        "synonyms": [],
+        "context": [
+          "すごい"
+        ],
+        "analyst_cues": [
+          "ですよね",
+          "すごい",
+          "ですね",
+          "んですよね"
+        ]
+      },
+      "commentary_excerpt": "かけた戦いです12番の変わって入った沼田すごいですねあのボールもらう前ずっとチラチラ見てるんですよね全体見てますねずっと見てますね"
+    },
+    {
+      "point_id": "T10",
+      "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+      "phase": "個人技術",
+      "video_id": "9qT2fFRbp8Y",
+      "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+      "tournament": "第45回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+      "jump_url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y&t=2324s",
+      "hit_sec": 2335.6,
+      "comment_end_sec": 2339.8,
+      "clip_start_sec": 2324,
+      "clip_end_sec": 2345,
+      "clip_duration_sec": 21,
+      "clip_range_label": "38:44–39:05",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 98,
+      "raw_score": 11.5,
+      "matched_keywords": {
+        "primary": [
+          "周りを見渡して"
+        ],
+        "synonyms": [
+          "頭の展開の速さ"
+        ],
+        "context": [
+          "トラップ",
+          "すごい"
+        ],
+        "analyst_cues": [
+          "と思います",
+          "すごい"
+        ]
+      },
+      "commentary_excerpt": "…ですが個別で相談すれば仕方ないのでどうやさんいかがでしたかびっくりしたなんか僕だったトラップで精一杯だと思うんですけどやっぱ周りを見渡して姑に切り替える頭の展開の速さがすごいなと思います奪ったのはかしましかしここは球際強くまだ痛いそれは"
+    },
+    {
+      "point_id": "T10",
+      "point_name": "もらう前の認知と事前イメージ（相手のスピード・向き＆2択準備）",
+      "phase": "個人技術",
+      "video_id": "9qT2fFRbp8Y",
+      "match_name": "第45回 決勝（フルマッチ）鹿島アントラーズ vs レジスタFC",
+      "tournament": "第45回全日本U-12",
+      "format": "full",
+      "url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y",
+      "jump_url": "https://www.youtube.com/watch?v=9qT2fFRbp8Y&t=1662s",
+      "hit_sec": 1674.5,
+      "comment_end_sec": 1678.8,
+      "clip_start_sec": 1662,
+      "clip_end_sec": 1684,
+      "clip_duration_sec": 22,
+      "clip_range_label": "27:42–28:04",
+      "confidence_label": "高（★★★）",
+      "confidence_pct": 94,
+      "raw_score": 9.5,
+      "matched_keywords": {
+        "primary": [
+          "周りを見て状況確認"
+        ],
+        "synonyms": [
+          "状況確認"
+        ],
+        "context": [],
+        "analyst_cues": [
+          "ますよね",
+          "ですね"
+        ]
+      },
+      "commentary_excerpt": "どちらが小笠原満男さんを父に持つ小笠原ひろ球団のキャプテン岡田さん父親譲りの子のキック精度が持ち味ですね今何かもね周りを見て状況確認見たらちょっと似てますよね"
+    }
+  ]
+}
